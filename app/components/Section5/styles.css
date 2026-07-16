@@ -1,0 +1,324 @@
+.section5 {
+	background-color: var(--white);
+	min-height: 100vh;
+	/* padding-top: 50px; */
+	z-index: 2;
+	position: relative;
+}
+
+
+.section5 .swiper {
+	width: 100%;
+	height: 50vh;
+	max-height: 536px;
+	margin-bottom: 50px;
+	background-color: var(--white);
+	::selection {
+        background-color: transparent;
+    }
+}
+
+.section5 .swiper-slide {
+
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 100%;
+	border-radius: 30px;
+	overflow: hidden;
+
+}
+
+.section5 .swiper-slide img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+
+.swiper-button-prev, .swiper-button-next {
+	top: var(--swiper-navigation-top-offset, 50%);
+	width: calc(var(--swiper-navigation-size) / 44 * 27);
+	height: var(--swiper-navigation-size);
+	color: var(--yellow);
+	background: var(--white);
+	padding: 35px;
+	border-radius: 50%;
+	&::after{
+		scale: 0.55;
+	}
+}
+
+.contact_banner{
+    width: 100%;
+    background-position: center center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	/* Hacemos la imagen un 40% más alta que el contenedor */
+    height: 140vh;
+    position: absolute;
+    /* top: 50%;
+    left: 50%; */
+    /* transform: translate(-50%, -50%); */
+}
+
+.parallax_container{
+	overflow: hidden;
+	width: 100%;
+	/* El contenedor define el area visible del parallax */
+	height: 100vh;
+	position: relative;
+}
+
+.contact_container{
+	display: flex;
+    width: 100%;
+    margin-inline: auto;
+    padding: 2.5% 5.5%;
+    padding-bottom: 2.5%;
+    border-radius:  0 ;
+    background-color: var(--white);
+    /* transform: translateY(-50px); */
+}
+
+.section5 .text_box{
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+    width: 55%;
+}
+
+.section5 .text_box .email{
+	width: fit-content;
+}
+.have_a_question{
+    margin-top: 20px;
+    width: 71%;
+	filter: opacity(0.7);
+
+}
+
+@media only screen and (max-width: 1605px) {
+   .section5 .contact_container {
+
+      padding-top: 1.25%;
+	  padding-bottom: 2%;
+	      /* transform: translateY(-35px); */
+    }
+
+	.section5 .contact_container .text_box{
+		padding: 3% 0;
+	}
+
+	.section5 .contact_form {
+
+		margin-top: 1%;
+		margin-bottom: 2%;
+	}
+}
+
+
+  @media only screen and (min-width: 1600px) and (max-width: 1605px) and (min-height: 950px) and (max-height: 1080px) {
+   .section5 .contact_container {
+
+      padding-top: 3%;
+	  padding-bottom: 3%;
+	      /* transform: translateY(-35px); */
+    }
+  }
+@media only screen and (min-width:1400px) and (max-width: 1550px) {
+
+
+	.section5 .have_a_question{
+		font-size: 0.8rem !important;
+	}
+
+	.section5 .contact_container h2.text.xxl.regular {
+
+		font-size: 80px;
+	}
+}
+@media only screen and (min-width:980px) and (max-width: 1399px) {
+    .section5 h2{
+       font-size: 80px !important;
+        
+    }
+
+		.section5 .contact_form textarea {
+        height: 95px;
+		margin-bottom: 7%;
+	}
+
+	.section5 .have_a_question{
+		font-size: 0.75rem !important;
+	}
+}
+
+@media only screen and (min-width:768px) and (max-width: 979px) {
+    .section5 h2{
+       font-size: 60px !important;
+        
+    }
+
+	.contact_container{
+        flex-direction: column;
+        padding-top: 40px;
+        transform: none;
+		border-radius: 0;
+    }
+
+	.section5 .text_box{
+       width: 100%;
+    }
+
+	
+    .have_a_question{
+        text-align: center;
+        width: 70%;
+		margin-inline: auto;
+		margin-left: 16%;
+        margin-bottom: 0px;
+    }
+
+    .email{
+        display: none;
+    }
+
+    .section5 h2{
+        text-align: center;
+        
+    }
+}
+@media only screen and (max-width: 1024) {
+	.contact_banner{
+		width: 100%;
+		background-position: center center;
+		background-repeat: no-repeat;
+		background-size: cover;
+		height: 105vh;
+		
+	}
+
+	.parallax_container{
+		overflow: hidden;
+		width: 100%;
+		height: 110vh;
+		/* border-radius: 40px 40px 0 0; */
+	}
+}
+
+@media only screen and (min-width:980px) and (max-width: 1024px) and (min-height:600px) and (max-height: 768px) {
+	.section5 .contact_form {
+		width: 50%;
+	}
+
+	.section5 .text_box {
+		width: 48%;
+	}
+
+	.section5 h2.text.xxl.regular{
+        font-size: 6vw !important;
+		margin-top: 10%;
+	}
+}
+@media only screen and (max-width: 767px) {
+	.section5{
+		/* padding-inline: 5px; */
+		padding-top: 0px;
+	}
+	.section5 .swiper-button-prev,.section5 .swiper-button-next {
+		top: unset;
+		bottom: -90px;
+		color: var(--white);
+		background: var(--black);
+	}
+
+	.section5 .swiper-button-prev{
+		right: 25%;
+		left: unset;
+	}
+
+	.section5 .swiper {
+		height: 90vh; 
+		max-height: 685px;
+		overflow: visible;
+	}
+	.section5 .swiper-slide {
+		border-radius: 15px;
+
+	}
+	.home_page .parallax_container{
+		display: none;
+	}
+
+    .contact_container{
+        flex-direction: column;
+        padding-top: 80px;
+		border-radius: 0;
+        /* transform: none; */
+    }
+    .section5 .text_box{
+       width: 100%;
+    }
+
+    .have_a_question{
+        text-align: center;
+        width: 77%;
+		margin-inline: auto;
+        margin-bottom: 30px;
+    }
+
+    .email{
+        display: none;
+    }
+
+    .section5 h2{
+        text-align: center;
+        
+    }
+
+
+
+}
+
+@media only screen and (min-width: 2250px) {
+	.email{
+		margin-top: 10%;
+		
+	}
+	    .contact_container{
+       padding-bottom: 2%;
+    }
+}
+@media only screen and (max-width: 380px) {
+	.section5 .swiper-button-prev{
+		right: 30%;
+	}
+
+	.section5 .swiper {
+        height: 75vh;
+        max-height: 685px;
+        overflow: visible;
+    }
+
+	    .have_a_question{
+
+        width: 95%;
+
+    }
+}
+
+    @media only screen and (min-width: 3440px) and (max-width: 3900px) and (min-height: 2560px) and (max-height: 2800px) {
+   .section5 .contact_container {
+
+      padding-top: 5%;
+	  padding-bottom: 6%;
+	      /* transform: translateY(-35px); */
+    }
+
+	.section5 .have_a_question{
+		margin-top: 3%;
+	}
+  }
+

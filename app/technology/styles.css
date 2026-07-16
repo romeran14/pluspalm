@@ -1,0 +1,32 @@
+.technology .contact_banner{
+    background-image: url("/images/technology/contact_banner.webp");
+    height: 150vh;
+}
+
+ @media only screen and (min-width:1440px) and (max-width: 1650px) {
+    .technology .contact_banner {
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        width: 120%;
+        /* height: 170vh; */
+    }
+}
+@media only screen and (min-width:1200px) and (max-width: 1440px) {
+    .technology .contact_banner{
+     /* margin-top: 15%; */
+      height: 150vh;
+    }
+}
+@media only screen and (max-width: 767px) {
+     .technology {
+        overflow-x: hidden;
+     }
+    .technology .contact_banner{
+        background-image: url("/images/technology/contact_banner_mobile.webp");
+        /* background-size: contain; */
+        /* margin-top: 10%; */
+        width: 110%;
+    }
+}
+

@@ -1,0 +1,37 @@
+.about-us{
+    background-color: var(--white);
+}
+
+#about-us .contact_banner{
+    background-image: url("/images/about-us/contact_section_image.webp");
+    /* height: 155vh; */
+    /* margin-top: 25%; */
+}
+
+ @media only screen and (min-width:1440px) and (max-width: 1650px) {
+    #about-us .contact_banner {
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        width: 120%;
+        /* height: 180vh; */
+    }
+}
+@media only screen and (min-width:1200px) and (max-width: 1440px) {
+    #about-us .contact_banner{
+     /* margin-top: 20%; */
+      /* height: 160vh; */
+    }
+}
+
+@media only screen and (max-width: 767px) {
+    #about-us{
+        overflow-x: hidden;
+    }
+    #about-us .contact_banner{
+        background-image: url("/images/about-us/mobile_contact_banner.webp");
+        /* background-size: contain; */
+        /* margin-top: 10%; */
+        width: 110%;
+    }
+}

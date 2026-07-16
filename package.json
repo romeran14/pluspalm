@@ -1,0 +1,33 @@
+{
+  "name": "world-global-frotend-dev",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@gsap/react": "^2.1.2",
+    "@heroui/navbar": "^2.2.22",
+    "@mantine/core": "^8.2.5",
+    "@mantine/hooks": "^8.2.5",
+    "gsap": "^3.13.0",
+    "lottie-react": "^2.4.1",
+    "next": "^15.4.11",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "swiper": "^11.2.10"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@types/next": "^9.0.0",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "15.4.7",
+    "typescript": "^5"
+  }
+}

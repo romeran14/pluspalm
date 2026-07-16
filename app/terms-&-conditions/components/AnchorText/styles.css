@@ -1,0 +1,363 @@
+.anchor_text {
+    margin-top: 15px;
+    margin-bottom: 15px;
+    width: calc(100% - 30px);
+    margin-inline: auto;
+    display: flex; 
+    justify-content: space-between; 
+    /* height: 3500px; */
+    position: relative;
+    margin-bottom: 5%;
+}
+
+.wrapper_nav{
+     width: 35%; /* Define un ancho para el nav */
+     height: auto;
+    position: relative;
+}
+
+.anchor_text .anchor_nav {
+    /* position: absolute;
+    top: 20px;  */
+    background-color: var(--yellow);
+    width: auto;
+    /* Remueve left: 0; y  */
+    /* height: fit-content; */
+    display: flex;
+    flex-direction: column;
+    padding: 2.5% 12.5%;
+    padding-bottom: 0;
+    padding-right: 15%;
+    border-radius: 2.5rem;
+    padding-top: 5%;
+    position: absolute;
+    top: 0;
+
+}
+
+.anchor_nav_mobile{
+    display: none;
+}
+
+.anchor_text .navbar_header{
+    margin: 7.55% 0;
+
+}
+
+
+.anchor_text .anchor_nav .a_cont{
+    margin-bottom: 7.5%;
+}
+
+
+.anchor_text .anchor_nav a, .anchor_text .icon_text{
+    color: rgba(252, 246, 236, 0.56);
+    font-size: 25px;
+    font-weight: 200;
+    white-space: pre;
+}
+
+.anchor_text .icon_text{
+  font-size: 18px;
+    font-weight: 700;
+    margin-top: 10%;
+}
+
+.anchor_text .anchor_nav a:hover, .anchor_text .anchor_nav :active{
+    color: var(--white);
+}
+
+.anchor_nav .iconbox{
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 5%;
+}
+
+.anchor_nav .iconbox img{
+    position: absolute;
+    right: 1.5rem;
+    top: 1.5rem;
+    width: 4rem;
+    aspect-ratio: 1;
+    height: 4rem;
+
+}
+
+.anchor_text .container_text {
+    width: 64%; /* Define un ancho para el texto */
+    padding: 5%;
+    border-radius: 40px;
+    border: rgba(18, 18, 18, 0.2) solid 1px;
+}
+
+.anchor_text .container_text ul {
+margin-left: 1rem;
+margin-top: 1rem;
+}   
+
+/* El resto de tus estilos */
+.anchor_text .container_text p, .anchor_text .container_text b, .anchor_text .container_text li {
+    font-size: 18px;
+    line-height: 1.25em;
+}
+
+.anchor_text .container_text h3 {
+    font-size: 40px;
+    font-weight: 400;
+}
+
+.anchor_text .container_text h4 {
+    font-size: 25px;
+    font-weight: 400;
+}
+
+.anchor_text .container_text h3, .anchor_text .container_text h4 {
+    margin: 1.3rem 0;
+}
+
+.anchor_text .container_text b {
+    margin-bottom: 2rem;
+}
+
+@media only screen and (min-width: 1440px) and (max-width: 1600px) {
+    .anchor_text .anchor_nav {
+      border-radius: 1.5rem;
+    }
+    .anchor_text .anchor_nav .a_cont {
+        margin-bottom: 2%;
+    }
+
+        .anchor_text .anchor_nav {
+        max-height:85lvh !important;
+        height:85lvh !important;
+    }
+    .anchor_text .navbar_header {
+        margin: 3.55% 0;
+    }
+    .anchor_nav .iconbox img{
+        width: 3rem;
+        height: 3rem;
+    }
+}
+
+@media only screen and (min-width: 1440px) and (max-width: 1600px) and (min-height: 900px) and (max-height: 950px) {
+
+        .anchor_text .anchor_nav {
+        max-height:70lvh !important;
+        height:70lvh !important;
+    }
+
+
+}
+
+@media only screen and (min-width: 1025px) and (max-width: 1440px) {
+    .anchor_text {
+        margin-top: 10px;
+        margin-bottom: 10px;
+        width: calc(100% - 20px);
+        margin-bottom: 5%;
+    }
+
+    .anchor_text .anchor_nav {
+         width: 80%;
+        padding: 4% 8.5%;
+        padding-bottom: 0;
+        padding-right: 10%;
+        max-height:85lvh;
+         border-radius: 1.35rem;
+    }
+    .anchor_text .anchor_nav a, .anchor_text .icon_text{
+        font-size: 1rem;
+    }
+
+    .anchor_nav .iconbox{
+    display: flex;
+    height:5%;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 5%;
+    }
+    .anchor_text .anchor_nav .a_cont{
+    margin-bottom:5%;
+}
+
+    .anchor_nav .iconbox img{
+        width: 2rem;
+        height: 2rem;
+    }
+}
+
+@media only screen and  (max-width: 1024px) {
+    .anchor_text .wrapper_nav {
+        display: none;
+    }
+
+    .anchor_text{
+        width: calc(100% - 10px);
+        flex-direction: column;
+    }
+
+    .anchor_text .container_text {
+    width: 100%; /* Define un ancho para el texto */
+    border-radius: 15px;
+    }
+
+    .anchor_text .container_text p,.anchor_text .container_text li , .anchor_text .anchor_nav a, .anchor_text .icon_text, .anchor_text b {
+    font-size:15.23px !important ;
+    }
+
+    .anchor_text .container_text h3 {
+        font-size: 33.84px;
+
+    }
+
+    .anchor_text .container_text h4 {
+        font-size:21.15px;
+
+    }
+
+    .anchor_nav_mobile{
+        display: flex;
+            background-color: var(--yellow);
+        width: 100%;
+        flex-direction: column;
+        padding: 5.5%;
+        border-radius: 10px;
+            display: flex;
+        height: 5%;
+        justify-content: space-between;
+        align-items: baseline;
+        margin-bottom: 2.5%;
+   
+    }
+
+    .anchor_nav_mobile .navbar_header{
+      font-size: 40px;
+      white-space: pre;
+      margin: 0;
+    }
+
+    .anchor_nav_mobile .iconbox{
+        display: flex;
+        height: 5%;
+        justify-content: space-between;
+        align-items: baseline;
+        margin-bottom: 1%;
+        width: 100%;
+    }
+
+    .anchor_nav_mobile .iconbox img{
+    
+        height: 40px;
+        
+    }
+    .anchor_text{
+        margin-top: 1%;
+    }
+
+    .anchor_text .icon_text {
+        margin-top: 0%;
+    }
+    .anchor_nav .iconbox img{
+        width: 2rem;
+        height: 2rem;
+    }
+}
+
+@media only screen and (min-width:800px) and (max-width: 1024px) and (min-height:600px) and (max-height: 768px) {
+    .anchor_nav_mobile {
+        padding: 3.5% 5.5% !important;
+    }
+
+        .anchor_nav_mobile .iconbox {
+
+        height: 4%;
+        margin-bottom: 1%; 
+
+    }
+
+    .anchor_nav_mobile .navbar_header {
+         margin-bottom: 1.5%; 
+    }
+}
+
+@media only screen and  (max-width: 390px) {
+ 
+
+  
+
+    .anchor_text .container_text p,.anchor_text .container_text li , .anchor_text .anchor_nav a, .anchor_text .icon_text, .anchor_text b {
+    font-size:15.23px !important ;
+    }
+
+    .anchor_text .container_text h3 {
+        font-size: 33.84px;
+
+    }
+
+    .anchor_text .container_text h4 {
+        font-size:21.15px;
+
+    }
+
+
+    .anchor_nav_mobile .navbar_header{
+      font-size:32px;
+      white-space: pre;
+    }
+
+    .anchor_nav_mobile .iconbox img{
+        height: 35px;
+    }
+
+}
+
+@media only screen and  (min-width: 2150px) {
+    .anchor_nav{
+        padding-right: 4.5% !important;
+    
+    }
+    .wrapper_nav .pin-spacer{
+    width: 100% !important;
+    }
+
+    .wrapper_nav .pin-spacer .anchor_nav{
+        width: 100% !important;
+        max-width: 80% !important;
+        min-height: 75vh !important;
+        height: 75vh !important;
+        max-height: 75vh !important;
+    }
+    .anchor_text .anchor_nav .a_cont {
+        margin-bottom: 5.5%;
+    }
+
+    .anchor_nav .iconbox img{
+        width: 5rem;
+        height: 5rem;
+    }
+}
+
+@media only screen and  (min-width: 2250px) {
+
+.anchor_text .container_text p,.anchor_text .container_text li , .anchor_text .anchor_nav a, .anchor_text .icon_text, .anchor_text b {
+    font-size: 0.99vw !important ;
+}
+
+.anchor_text .container_text h3 {
+    font-size: 2.083vw;
+
+}
+
+.anchor_text .container_text h4 {
+    font-size: 1.302vw;
+
+}
+}
+@media only screen and  (min-width: 3150px) {
+    .anchor_nav .iconbox img{
+        width: 5rem;
+        height: 5rem;
+    }
+}

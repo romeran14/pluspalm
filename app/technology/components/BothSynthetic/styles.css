@@ -1,0 +1,301 @@
+.both-synthetic{
+    padding: 2% 0;
+    min-height: 95vh;
+    width: calc(100% - 30px) ;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    aspect-ratio: calc(1920/980);
+}
+
+.both-synthetic   .show_mobile{
+    display:none;
+}
+
+.both-synthetic   .hide_mobile{
+    display:block;
+}
+
+.both-synthetic .image_cont{
+    width: 41.25%;
+    flex-direction: column;
+    display: flex;
+    justify-content: space-between;
+}
+
+.both-synthetic .image_cont img{
+    width: 100%;
+}
+.both-synthetic .yellow_card{
+   width: 57.25%;
+   height: 100%;
+   display: flex;
+   justify-content: space-between;
+   align-items: flex-start;
+   flex-direction: column;
+   padding: 3%;
+   padding-bottom: 5%;
+   background-color: var(--yellow);
+    border-radius: 40px;
+}
+
+.both-synthetic .icon_box {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+}
+
+.both-synthetic .card_upper_text span{
+    padding: 2% 10.5%;
+    border: 1px solid var(--white);
+    border-radius: 30px;
+    white-space: pre;
+}
+
+.both-synthetic .opaque_span{
+    color:rgba(252, 246, 236, 0.5) ;
+}
+
+.both-synthetic .card_header_text{
+    font-size: 75px;
+}
+
+.both-synthetic .leaf{
+    width: 6.5%;
+    aspect-ratio: 1;
+    margin-left: 2%;
+
+}
+
+.both-synthetic .first_p,.both-synthetic .second_p{
+    width: 87%;
+    /* background-color: chartreuse; */
+}
+
+.both-synthetic .both_image{
+    height: 67%;
+    object-fit: cover;
+    border-radius: 40px;
+}
+
+.both-synthetic .both_image2{
+    height: 30%;
+     object-fit: cover;
+     border-radius: 40px;
+}
+.both-synthetic .card_lower_text{
+    width: 100%;
+}
+
+.both-synthetic .card_lower_text span{
+    color: var(--white);
+}
+
+
+@media only screen and (min-width: 1025px) and (max-width: 1650px) {
+   .both-synthetic{
+        margin-top: 10px;
+        margin-bottom: 10px;
+        width: calc(100% - 20px) ;
+    }
+
+    .both-synthetic .yellow_card h4.text.white.l.regular{
+        font-size: 3.25rem !important;
+    }
+}
+
+@media only screen and (min-width: 1025px) and (max-width: 1280px) {
+
+
+    .both-synthetic .yellow_card h4.text.white.l.regular{
+        font-size: 3.05rem !important;
+    }
+}
+
+@media only screen  and (max-width: 1024px) {
+    .both-synthetic{
+        margin-top: 1%;
+        padding: 0;
+        margin-bottom: 0%;
+        width: calc(100% - 20px) ;
+        flex-direction: column-reverse;
+        aspect-ratio: unset;
+        min-height: unset;
+        justify-content: flex-start;
+    }
+
+    .both-synthetic .divided_container{
+        flex-direction: column;
+        aspect-ratio: unset;
+    }
+
+    .both-synthetic .icon_box {
+        height: 40px;
+    }
+
+    .both-synthetic .icon_box .leaf{
+        height: 38px;
+        width: 38px;
+    }
+
+     .both-synthetic   .show_mobile{
+        display:block;
+     }
+
+    .both-synthetic   .hide_mobile{
+        display:none;
+     }
+
+
+    .both-synthetic .yellow_card{
+        width: 100%;
+        height:unset;
+        padding: 7%;
+        border-radius:15px;
+        padding-top: 5%;
+    }
+
+    .both-synthetic .card_upper_text span{
+        padding: 2.5% 15.5%;
+        font-size: 18px;
+        border-radius: 20px;
+       
+    }
+
+    .both-synthetic .yellow_card h4.text.white.l.regular{
+        font-size: 50px;
+         margin-bottom: 5%;
+    }
+    .both-synthetic .first_p,.both-synthetic .second_p{
+        font-size: 18px;
+        margin-bottom: 5%;
+    
+    }
+
+    .both-synthetic .image_cont{
+        width: 100%;
+        aspect-ratio: calc(419/300);
+        border-radius: 5px;
+    }
+    .both-synthetic .both_image2{
+        display: none;
+    }
+    .both-synthetic .both_image {
+        object-fit: cover;
+        border-radius: 15px;
+        height: 100%;
+        margin-bottom: 2%;
+    }
+
+    .both-synthetic .icon_box {
+        margin-bottom: 2.5%;
+    }
+}
+
+@media only screen and (max-width: 767px) {
+    .both-synthetic{
+        margin-top: 1%;
+        margin-bottom: 0%;
+        width: calc(100% - 15px) ;
+        height: auto;
+        min-height: auto;
+    }
+
+    .both-synthetic .divided_container{
+        aspect-ratio: unset;
+    }
+
+
+    .both-synthetic .yellow_card{
+        border-radius:15px;
+    }
+
+    .both-synthetic .yellow_card h4.text.white.l.regular{
+        font-size: 30px;
+    }
+    .both-synthetic .first_p,.both-synthetic .second_p{
+        font-size: 14px;
+        margin: 2.5% 0;
+    
+    }
+
+    .both-synthetic p.text.white-opaque.s.regular.card_lower_text, .both-synthetic .card_upper_text{
+        font-size: 14px;
+
+    }
+
+
+
+    .both-synthetic .card_upper_text span{
+        padding: 3% 12.25%;
+        border: 1px solid var(--white);
+        border-radius: 30px;
+    }
+}
+
+@media only screen and (max-width: 390px) {
+    .both-synthetic{
+        margin-bottom: 10%;
+        width: calc(100% - 7.5px) ;
+        padding: 0;
+    }
+
+
+    .both-synthetic .yellow_card{
+        aspect-ratio: 1.36;
+
+    }
+
+    .both-synthetic .card_header_text{
+        font-size: 22px !important;
+        margin-bottom: 5%;
+    }
+
+    .both-synthetic .card_upper_text span{
+        padding: 0.4% 2%;
+    
+        border-radius: 15px;
+    }
+    .both-synthetic .first_p,.both-synthetic .second_p{
+        width: 94%;
+        margin-bottom: 5%;
+        /* background-color: chartreuse; */
+    }
+        .both-synthetic .card_upper_text span{
+        padding: 3.5% 12.25%;
+        border: 1px solid var(--white);
+        border-radius: 30px;
+    }
+}
+
+@media only screen and (min-width: 2250px) {
+    .both-synthetic .yellow_card h4.text.white.l.regular{
+        font-size:4vw;
+    }
+
+    .both-synthetic .first_p,.both-synthetic .second_p{
+        width: 90%;
+        /* background-color: chartreuse; */
+    }
+
+    .both-synthetic .both_image2{
+
+        border-radius: 80px;
+    }
+
+    .both-synthetic .both_image{
+
+        border-radius: 80px;
+    }
+
+    .both-synthetic .yellow_card{
+        border-radius: 80px;
+    }
+
+    .both-synthetic .card_upper_text span{
+        padding: 2.5% 10.5%;
+        border-radius: 50px;
+ 
+    }
+}

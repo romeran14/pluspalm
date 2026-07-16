@@ -1,0 +1,61 @@
+.audio-player{
+    position: fixed;
+    top: 15px;
+    right: 15px;
+    background-color: var(--black);
+    height: 75px;
+    width: 75px;
+    border-radius: 20px;
+   padding: 0.5%;
+   box-sizing: border-box;
+   cursor: pointer;
+   z-index: 0;
+}
+
+@media only screen and (min-width:1400px) and (max-width: 1650px) {
+    .audio-player {
+        height: 65px;
+        width:65px;
+    }
+}
+
+@media only screen and (min-width:1024px) and (max-width: 1400px) {
+    .audio-player {
+        height: 55px;
+        width: 55px;
+    }
+}
+@media only screen and (max-width:1024px)  {
+    .audio-player {
+        display: none;
+    }
+
+}
+
+@media only screen and (min-width:2150px)  {
+    .audio-player {
+        top: 3%;
+        height: 90px;
+        width:90px;
+        border-radius: 40px;
+    }
+
+}
+
+@media only screen and (min-width:3150px)  {
+    .audio-player {
+        top: 3%;
+        height: 130px;
+        width:130px;
+        border-radius: 60px;
+    }
+
+}
+
+.audio-player .zaudio_btn{
+  width: 100%;
+  height: 100%;
+  background-color: transparent;
+  outline: none;
+  border: none;
+}

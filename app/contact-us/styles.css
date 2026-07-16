@@ -1,0 +1,5 @@
+@media only screen and (min-width: 1024px) {
+    #contact-us .footer{
+    border-radius: 0;
+    }
+}

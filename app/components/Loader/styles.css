@@ -1,0 +1,203 @@
+.loader_container{
+	background-color: var(--black);
+	/* opacity: 1; */
+	justify-content: center;
+	align-items: center;
+	height: 100dvh;
+	width: 100vw;
+	display: flex;
+	position: fixed;
+	left: 0;
+	top: 0;
+	bottom: 0;
+    z-index: 9999;
+	opacity: 0; /* Asegura el estado inicial para la animación de entrada */
+  pointer-events: none; /* Evita interacciones mientras está oculto */
+}
+
+.loader_container_box{
+	width: 100%;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-direction: column;
+	height: 100%;
+	position: relative;
+}
+
+.loaderContainer{
+	width: 100%;
+	position: absolute;
+    bottom: 0%;
+}
+
+.loader_track{
+	background-color: var(--black);
+	width: 100%;
+	height: 10px;
+	transition: none;
+	position: absolute;
+    bottom: 0;
+}
+
+.loader_fill{
+	background-color: var(--yellow);
+	background: linear-gradient(90deg, #AB8E4C 0%, #EFD57F 50%, #A6813D 100%);
+	height: 10px;
+    transform: scaleX(0);
+    will-change: transform;
+	transform-origin: left;
+}
+
+.nextjs-toast{
+	display: none !important;
+}
+
+
+.loader_logo {
+  width: 500px;
+  height: 500px;
+}
+
+@media (max-width:1650px) {
+  .loader_logo {
+    width: 375px;
+    height: 375px;
+  }
+}
+
+@media (max-width:1440px) {
+  .loader_logo {
+    width: 300px;
+    height: 300px;
+  }
+}
+
+@media (max-width:1280px) {
+  .loader_logo {
+    width: 250px;
+    height: 250px;
+  }
+}
+
+@media (max-width:980px) {
+  .loader_logo {
+    width: 220px;
+    height:220px;
+  }
+}
+
+/* Vistas inferiores a 767px */
+@media (max-width: 767px) {
+  .loader_logo {
+    width: 170px;
+    height: 170px;
+  }
+}
+
+/* Vistas superiores a 2250px */
+@media (min-width: 2250px) {
+  .loader_logo {
+    width: 800px;
+    height: 800px;
+  }
+}
+
+@media (min-width: 3250px) {
+  .loader_logo {
+    width: 950px;
+    height: 950px;
+  }
+}
+
+p.m.loader_number{
+  color: 	rgba(255, 255, 255, 0.2);
+  padding-left: 1.5%;
+  padding-bottom: 1.55%;
+  font-size: 50px;
+  position: absolute;
+  
+  left: 0;
+    bottom: 0;
+}
+
+@media only screen and (max-width: 767px) {
+	.loader_logo{
+		height: 220px;
+		width:220px;
+	}
+
+	p.m.loader_number{
+margin-bottom: 5%;
+	font-size: 30px;
+	}
+}
+
+@media only screen and (max-width: 390px) {
+	.loader_logo{
+		height: 190px;
+		width:190px;
+	}
+
+	p.m.loader_number{
+
+	font-size: 26px;
+  margin-bottom: 5%;
+	}
+}
+
+@media only screen and (min-width: 2250px) {
+	.loader_logo{
+
+		aspect-ratio: 1;
+	}
+
+  p.m.loader_number{
+  font-size: 3.75vw;
+  }
+
+}
+
+.no-scroll {
+  overflow: hidden;
+}
+
+.loader_container {
+  /* ... tus estilos existentes ... */
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease-in-out;
+}
+
+.loader_container.visible {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.loader_container.hiding {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Animación para que el logo se desvanezca hacia arriba */
+.loader_logo {
+    transition: transform 0.25s ease-out, opacity 0.4s ease-out;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.loader_logo.hiding {
+    opacity: 0;
+    transform: translateY(-40px);
+}
+
+.loader_container_box {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.25s ease-out, transform 0.25s ease-out;
+}
+
+.loader_container_box.visible {
+  opacity: 1;
+  transform: translateY(0);
+}

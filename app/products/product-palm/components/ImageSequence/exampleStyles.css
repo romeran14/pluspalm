@@ -1,0 +1,37 @@
+.text-container.example .show_mobile{
+    display: none;
+}
+@media only screen and (max-width: 1024px) {
+    .text-container.example{
+      width:100%;
+      margin: auto;
+      left: 0;
+      top: 12.5%;
+    }
+    .text-container.example .show_mobile{
+        display: block;
+    }
+    .text-container.example .text_image_seq_example{
+        text-align: center;
+        width: 90%;
+        margin: auto;
+        line-height: 0.9em;
+    }
+    .text_image_seq_example br{
+      display: none;
+    }
+
+    .pin-container canvas{
+       filter: brightness(0.8);
+    }
+}
+
+@media only screen and (max-width: 380px) {
+
+    .text-container.example .text_image_seq_example{
+        width: 80%;
+    }
+    .text-container.example{
+      top: 17%;
+    }
+}

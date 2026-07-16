@@ -1,0 +1,881 @@
+.section3 {
+    background-color: var(--white);
+    min-height: 101vh;
+    display: flex;
+    justify-content:flex-start;
+    flex-direction: column;
+    align-items: center;
+    /* background-image: url("/images/section_3_bg.png"); */
+    background-size: cover;
+    background-position: bottom center;
+    position: relative;
+    overflow: hidden;
+    margin-bottom: -7px;
+}
+
+.header_section3{
+    text-align: center;
+    font-size: 100px;
+    margin-top: 100px;
+}
+
+.key_benefits{
+    margin: 30px 0;
+}
+
+.planet_container{
+    position: absolute;
+    margin-inline: auto;
+     bottom:-30%;
+     /* wi */
+}
+
+.planet_image{
+    object-fit: contain;
+}
+
+/* .enter_animation{
+    z-index: 1;
+} */
+.yellow_marker{
+    background-color: var(--yellow);
+    border-radius: 50%;
+    aspect-ratio: 1;
+    width: 30px;
+    position: absolute;
+    opacity: 0;
+}
+
+.section3 .enter_animation{
+    transform: translateY(-20%);
+    opacity: 0;
+     z-index: 1;
+}
+
+.marker_1{
+    bottom: 45%;
+    left: 5%;
+    width: 20px;
+}
+
+.marker_2{
+    top: 22%;
+    left: 4.5%;
+    width: 40px; 
+}
+
+.marker_3{
+    top: -1.5%;
+    left: 42%;
+}
+
+.marker_4{
+    top: 16%;
+    right: 9%;
+     width: 40px;
+
+    }
+
+.marker_5{
+    bottom: 50%;
+    right: -1%;
+    width: 20px;
+}
+
+.marker_6{
+    bottom: 55%;
+    right: 62%;
+}
+
+.label_marker{
+    position: absolute;
+    background-color: #fff;
+    padding: 7.5px 30px;
+    border-radius: 40px;
+    height: 47px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.label_marker span{
+    text-transform: uppercase;
+    font-weight: 700;
+    color: var(--black);
+    font-size: 15px;
+    text-align: center;
+}
+
+.label_2{
+    top: 12.5%;
+    left: -10%;
+}
+
+.label_4{
+    top: 7%;
+    right: -3.5%;
+}
+
+.label_5{
+    bottom: 62%;
+    right: 50%;
+}
+
+.label_6{
+    bottom: 55.5%;
+    right: -22%;
+}
+
+
+
+@media only screen and (min-width:1400px) and (max-width: 1600px) {
+    .planet_image{
+        width:500px ;
+    }
+    .label_marker span{
+    font-size: 14px;
+    }
+
+    /* .header_section3 {
+        text-align: center;
+        margin-top: 4%;
+    } */
+}
+
+@media only screen and (min-width:1400px) and (max-width: 1600px) and (min-height:850px) and (max-height: 950px) {
+    .header_section3 {
+      
+        margin-top:15%;
+    }
+
+    .planet_container{
+           
+         bottom: -22%;
+    
+    }
+}
+
+@media only screen and (min-width:1400px) and (max-width: 1600px) and (min-height:650px) and (max-height: 660px) {
+    .header_section3 {
+      
+        margin-top:5%;
+    }
+
+    .planet_container{
+           
+         bottom: -35%;
+    
+    }
+}
+
+@media only screen and (max-width: 1400px) {
+    .label_marker span{
+    font-size: 12px;
+}
+}
+
+@media only screen and (min-width:1200px) and (max-width: 1399px) {
+    .planet_image{
+        width:400px ;
+    }
+    .yellow_marker{
+    width: 20px;
+    }
+
+    .label_marker{
+    padding: 5px 15px;
+    height: 35px;
+
+    }
+
+    .planet_container{
+         bottom: -22%;
+    }
+}
+
+@media only screen and (min-width:1024px) and (max-width: 1200px) {
+    .planet_image{
+        width:300px ;
+    }
+    .yellow_marker{
+    width: 16px;
+    }
+
+    .label_marker{
+    padding: 2.5px 10px;
+    height: 30px;
+
+    }
+
+    .planet_container{
+         bottom: -17%;
+    }
+}
+
+@media only screen and (min-width:768px) and (max-width: 1023px) {
+
+    .planet_image{
+        width:400px ;
+    }
+    .yellow_marker{
+    width: 20px;
+    }
+
+    .label_marker{
+    padding: 5px 15px;
+    height: 35px;
+
+    }
+
+    .planet_container{
+         bottom: 21%;
+    }
+
+        .header_section3{
+        margin-top:18% ;
+        text-transform: capitalize;
+    }
+}
+
+@media only screen and (min-width:800px) and (max-width: 1024px) and (min-height:600px) and (max-height: 768px) {
+
+    .section3{
+        min-height: 75vh;
+    }
+    .planet_image{
+        width:40vw ;
+    }
+    .yellow_marker{
+    width: 15px;
+    }
+
+    .label_marker{
+    padding: 5px 15px;
+    height: 35px;
+
+    }
+
+    .section3 .key_benefits{
+        margin: 2% 0;
+    }
+
+    .planet_container{
+         bottom: -30%;
+    }
+
+        .section3 h2.text.l.regular.header_section3 {
+        margin-top:7.55% ;
+        text-transform: capitalize;
+      
+        font-size: 4.5vw !important;
+    
+    }
+
+    .section3 h2.text.l.regular.header_section3{
+    font-size: 25px;
+    }
+
+    .section3 p.text.xxs.regular.key_benefits.enter_animation{
+        font-size: 12px;
+    }
+
+    .label_2{
+        top: 7.5%;
+        left: -10%;
+    }
+
+    .label_4{
+        top: 3%;
+        right: -3.5%;
+    }
+
+    .label_5{
+        bottom: 63%;
+        right: 50%;
+    }
+
+    .label_6{
+        bottom: 56.5%;
+        right: -22%;
+    }
+}
+
+
+@media only screen and (min-width: 768px) and (max-width: 775px) and (min-height: 480px) and (max-height: 550px) {
+  .planet_image{
+        width:310px ;
+    }
+    .yellow_marker{
+    width: 15px;
+    }
+
+    .label_marker{
+    padding: 5px 15px;
+    height: 35px;
+
+    }
+
+    .planet_container{
+         bottom: -20.5%;
+    }
+
+    .header_section3{
+        margin-top:5% ;
+        text-transform: capitalize;
+    }
+
+    .section3 h2.text.l.regular.header_section3{
+    font-size: 25px;
+}
+
+.section3 p.text.xxs.regular.key_benefits.enter_animation{
+    font-size: 12px;
+}
+
+    .label_2{
+        top: 7.5%;
+        left: -10%;
+    }
+
+    .label_4{
+        top: 3%;
+        right: -3.5%;
+    }
+
+    .label_5{
+        bottom: 63%;
+        right: 50%;
+    }
+
+    .label_6{
+        bottom: 56.5%;
+        right: -22%;
+    }
+}
+
+
+@media only screen and (min-width:1400px) and (max-width: 1600px) {
+    .label_2{
+        top: 10%;
+        left: -10%;
+    }
+
+    .label_4{
+        top: 4.5%;
+        right: -3.5%;
+    }
+
+    .label_5{
+        bottom: 63%;
+        right: 50%;
+    }
+
+    .label_6{
+        bottom: 56.5%;
+        right: -22%;
+    }
+}
+
+@media only screen and (min-width:1200px) and (max-width: 1399px) {
+    .label_2{
+        top: 10%;
+        left: -10%;
+    }
+
+    .label_4{
+        top: 4.5%;
+        right: -3.5%;
+    }
+
+    .label_5{
+        bottom: 63%;
+        right: 50%;
+    }
+
+    .label_6{
+        bottom: 58.5%;
+        right: -22%;
+    }
+}
+
+@media only screen and (min-width:1024px) and (max-width: 1200px) {
+    .label_2{
+        top: 10%;
+        left: -10%;
+    }
+
+    .label_4{
+        top: 4.5%;
+        right: -3.5%;
+    }
+
+    .label_5{
+        bottom: 63%;
+        right: 50%;
+    }
+
+    .label_6{
+        bottom: 58.5%;
+        right: -22%;
+    }
+}
+
+@media only screen and (max-width: 767px) {
+    .section3 {
+        /* background-image: url("/images/section_3_bg_mobile.png"); */
+        background-size: contain;
+        background-repeat: no-repeat;
+        min-height: 100vh;
+        overscroll-behavior-y: none;
+        -webkit-overflow-scrolling: touch;
+    }
+    @supports (-webkit-touch-callout: none) {
+        .section3 { min-height: 115vh; }
+    }
+
+
+    .header_section3{
+        margin-top:12% ;
+        white-space: pre;
+        text-transform: capitalize;
+    }
+
+    .key_benefits{
+       text-align: center;
+       width: 85%;
+    }
+
+
+    .planet_image{
+        width:92vw ;
+    }
+
+    .planet_container{
+        bottom: 13%;
+    }
+
+    .label_marker span{
+    font-size: 12px;
+        white-space: pre;
+    }
+
+    .yellow_marker{
+        background-color: var(--yellow);
+        border-radius: 50%;
+        aspect-ratio: 1;
+        width: 14px;
+        position: absolute;
+    }
+
+    .marker_1{
+        bottom: 7%;
+        left: 23.5%;
+        width: 10px;
+    }
+
+    .marker_2{
+        top: 22%;
+        left: 4.5%;
+        width: 18px;
+    }
+
+    .marker_3{
+        top: unset;
+       bottom: 3%;
+        right: 30%;
+        left: unset;
+    }
+
+    .marker_4{
+        top: 16%;
+        right: 9%;
+        width: 18px;
+    }
+
+    .marker_5{
+        bottom: 32%;
+        right: 18%;
+        width: 10px;
+    }
+
+    .marker_6{
+        bottom: 39%;
+        right: 69%;
+    }
+
+    .label_marker{
+        position: absolute;
+        background-color: #ffffff;
+        padding: 7.5px 15px;
+        border-radius: 40px;
+        height: unset;
+        min-height: 39px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+
+
+    .label_2{
+        top: 25%;
+        left: unset;
+        right: 0%;
+    }
+
+    .label_4{
+        top:unset;
+        right: 0%;
+        bottom: -12%;
+    }
+
+    .label_5{
+        bottom: 22%;
+        right: 50%;
+    }
+
+    .label_6{
+        bottom: unset;
+        right: unset;
+        left: 0%;
+        top: 4%;
+    }
+}
+
+
+
+@media only screen and (max-width: 380px) {
+    .header_section3 {
+
+        margin-top: 1%;
+    }
+}
+
+@media only screen and (min-width: 2250px) {
+    .planet_container{
+        bottom:-25%;
+        /* wi */
+    }
+
+    .planet_image{
+        width:37vw ;
+    }
+    .label_marker span{
+    font-size: 30px;
+}
+
+    .label_marker{
+        padding: 20px 30px;
+        border-radius: 50px;
+        height: 90px;
+    }
+
+    .yellow_marker{
+        width: 60px;
+    }
+    .section3{
+        padding-top: 5%;
+    }
+   .section3 .header_section3 {
+        font-size: 5vw ;
+    }
+}
+
+@media only screen and (max-width: 380px) {
+ 
+    .key_benefits {
+    margin: 3% 0;
+}
+}
+
+@media only screen and (min-width: 520px) and (max-width: 580px) and (min-height: 480px) and (max-height: 570px) {
+  .planet_image{
+        width:270px ;
+    }
+    .yellow_marker{
+    width: 14px;
+    }
+
+    .label_marker{
+    padding: 5px 15px;
+    height: 35px;
+    transform: scale(0.85);
+
+    }
+
+    .planet_container{
+         bottom: -25.5%;
+    }
+
+    .header_section3{
+        margin-top:5% ;
+        text-transform: capitalize;
+    }
+
+    .section3 h2.text.l.regular.header_section3{
+    font-size: 25px;
+}
+
+.section3 p.text.xxs.regular.key_benefits.enter_animation{
+    font-size: 10px;
+}
+
+    .label_2{
+        top: -15.5%;
+        left: -15%;
+        right: unset;
+    }
+
+    .label_4{/*list*/
+        top: 25%;
+        right: -32.5%;
+        left: unset;
+    }
+
+    .label_5{/*list*/
+        bottom: 53%;
+        right: 70%;
+    }
+
+    .label_6{
+        bottom: unset;
+        right: -35%;
+          left: unset;
+          top: -15%;
+    }
+
+    .marker_1{
+        bottom: unset;
+        left: 25%;
+        top: 2.5%;
+    }
+        .marker_3{
+        bottom: unset;
+        left: unset;
+        right: 25%;
+        top: 2.5%;
+    }
+}
+
+
+@media only screen and (min-width: 450px) and (max-width: 490px) {
+
+    .planet_image{
+        width:92vw ;
+    }
+    .yellow_marker{
+    width: 20px;
+    }
+
+    .label_marker{
+    padding: 5px 15px;
+    height: 35px;
+
+    }
+
+    .planet_container{
+         bottom:12%;
+    }
+
+    .header_section3{
+        margin-top:5% ;
+        text-transform: capitalize;
+    }
+
+    .section3 h2.text.l.regular.header_section3{
+    
+        margin-top: 20%;
+
+    }
+
+    .section3 .key_benefits{
+        margin: 2.5% 0;
+    }
+}
+
+@media only screen and (min-width:380px) and (max-width: 450px) {
+
+
+
+    .planet_container{
+         bottom:12%;
+    }
+
+ 
+
+    .section3 h2.text.l.regular.header_section3{
+
+        margin-top:22.5%;
+         text-transform: capitalize;
+
+    }
+
+    .section3 .key_benefits{
+        margin: 4% 0;
+    }
+
+
+}
+
+@media only screen and (min-width:340px) and (max-width: 380px) {
+
+    .planet_image{
+        width:92vw ;
+    }
+    .yellow_marker{
+    width: 15px;
+    }
+
+    .label_marker{
+    padding: 5px 15px;
+    height: 35px;
+
+    }
+
+    .planet_container{
+         bottom:7.5%;
+    }
+
+    .header_section3{
+        margin-top:5% ;
+        text-transform: capitalize;
+
+    }
+
+    .section3 h2.text.l.regular.header_section3{
+       font-size: 28px !important;
+        margin-top:12.5%;
+
+    }
+
+    .section3 .key_benefits{
+        margin: 2.5% 0;
+    }
+
+    .label_2{
+        top: 25.5%;
+        left: unset;
+        right: 0%;
+    }
+
+    .label_4{
+        top:unset;
+        right: 0%;
+        bottom: 16%;
+    }
+    .label_5{
+        bottom: 22%;
+        right: 50%;
+    }
+    .label_6{
+        bottom: unset;
+        right: unset;
+        left: 0%;
+        top: 2%;
+    }
+}
+
+
+@media only screen and (min-width:300px) and (max-width: 339px) {
+
+    .planet_image{
+        width:92vw ;
+    }
+
+
+
+
+    .planet_container{
+         bottom:7.5%;
+    }
+
+    .header_section3{
+        margin-top:4% ;
+        text-transform: capitalize;
+
+    }
+
+    .section3 h2.text.l.regular.header_section3{
+       font-size: 28px !important;
+        margin-top:9%;
+
+    }
+
+    .section3 .key_benefits{
+        margin: 1.5% 0;
+        font-size: 11px !important;
+    }
+
+    .section3 button{
+        transform: scale(0.75);
+    }
+
+    .label_2{
+        top: 25.5%;
+        left: unset;
+        right: 0%;
+    }
+
+    .label_4{
+        top:unset;
+        right: 0%;
+        bottom: 16%;
+    }
+    .label_5{
+        bottom: 22%;
+        right: 50%;
+    }
+    .label_6{
+        bottom: unset;
+        right: unset;
+        left: 0%;
+        top: 2%;
+    }
+}
+
+  @media only screen and (max-width: 290px) {
+    .section3    h2.text.l.regular.header_section3 {
+        font-size: 24px !important;
+        margin-top: 20%;
+    }
+
+    .section3 p.text.xxs.regular.key_benefits {
+    font-size: 11px !important;
+}
+
+.section3 .Bottom {
+
+        white-space: pre;
+        transform: scale(0.75);
+    }
+
+    .section3 .label_marker{
+           transform: scale(0.75);
+    }
+  }
+
+  @media only screen and (min-width:3440px) and (max-width: 3500px) and (min-height:2500px) and (max-height: 2650px) {
+   .section3 .header_section3{
+    margin-top: 300px;
+   }
+
+
+    .section3 .planet_container{
+         bottom:-16%;
+    }
+}
+
+@media only screen and (min-width:480px) and (max-width: 500px) and (min-height:600px) and (max-height: 620px) {
+   .section3 h2.text.l.regular.header_section3 {
+    margin-top: 0  !important;
+    transform: scale(0.75);
+   }
+
+   .section3 .planet_container{
+    bottom: 6%;
+   }
+
+   .section3 .planet_image{
+    width: 70vw;
+   }
+}

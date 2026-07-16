@@ -1,0 +1,8 @@
+.terms-conditions .contact_banner{
+    background-image: url("/images/legal/contact_banner_terms-conditions.webp");
+}
+@media only screen and (max-width: 767px) {
+    .terms-conditions .contact_banner{
+        background-image: url("/images/legal/contact_banner_terms-conditions_mobile.webp");
+    }
+}

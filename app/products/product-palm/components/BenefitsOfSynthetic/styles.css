@@ -1,0 +1,320 @@
+.benefits-of-synthetic{
+    min-height: 100vh;
+    padding: 5.5%;
+    padding-bottom: 0;
+    
+}
+
+.benefits-of-synthetic .moving_cards_containers{
+  width: 100%;
+ 
+}
+
+.benefits-of-synthetic .moving_cards_containers .moving_card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5% 0;
+  border-bottom: 1px solid rgba(18, 18, 18, 0.25);
+  transition: transform 0.5s;
+  will-change:transform ;
+  height: 185px;
+}
+
+.benefits-of-synthetic .moving_cards_containers .moving_card:last-child {
+
+  border-bottom:none;
+
+}
+
+.benefits-of-synthetic .moving_cards_containers .moving_card img ,.benefits-of-synthetic .moving_cards_containers .moving_card .image_container_moving {
+  aspect-ratio: 1.5;
+  width: 100%;
+  border-radius: 30px;
+  object-fit: cover;
+  z-index: 0;
+
+}
+
+
+.benefits-of-synthetic .moving_cards_containers .moving_card .image_container_moving::before {
+    transition: all ease-in 0.3s;
+    width: 100%;
+    transform-origin: bottom left;
+    background-color: var(--yellow);
+    position: absolute;
+    content: " ";
+    top: 0;
+    left: 0;
+    z-index: -1;
+    height: 100%;
+    border-radius: 30px;
+     opacity: 0;
+}
+
+
+.benefits-of-synthetic .moving_cards_containers .moving_card .image_container_moving {
+    transition: all ease-in 0.5s;
+    width: 15%;
+    transform-origin: bottom left;
+    position: relative;
+    z-index: 1;
+    opacity: 0;
+}
+
+.center_bottom{
+   
+    margin: auto;
+}
+
+.benefits-of-synthetic button.Bottom.blur.center_bottom {
+    margin-top: 7%;
+}
+
+
+.bg_yellow_opaque{
+  background-color: rgba(171, 142, 76, 0.15);
+  padding: 0.5%;
+  border-radius: 30px;
+  font-weight: 700;
+  width: 12%;
+  text-align: center;
+  margin-right: 15%;
+}
+
+.benefits-of-synthetic .description_benefit{
+  width: 27%;
+}
+
+.benefits-of-synthetic .description_benefit span{
+  font-weight: 700;
+}
+.benefits-of-synthetic .benefit_title{
+  width: 30%;
+  white-space: pre;
+}
+
+
+.benefits-of-synthetic .title_container{
+    display: flex;
+    width: 40%;
+
+
+}
+.benefits-of-synthetic .show_mobile{
+  display: none;
+}
+
+
+/* Primer elemento (sin retraso) */
+.benefits-of-synthetic .moving_cards_containers.intercepted .moving_card:nth-child(1) .image_container_moving {
+    transform: rotate(10deg);
+    opacity: 1;
+    transition-delay: 0s; /* Opcional, pero explícito para mayor claridad */
+}
+
+.benefits-of-synthetic .moving_cards_containers.intercepted .moving_card:nth-child(1) .image_container_moving::before {
+    transform: rotate(-6deg);
+    opacity: 1;
+    transition-delay: 0s;
+}
+
+/* Segundo elemento (1 segundo de retraso) */
+.benefits-of-synthetic .moving_cards_containers.intercepted .moving_card:nth-child(2) .image_container_moving {
+    transform: rotate(10deg);
+    opacity: 1;
+    transition-delay: 0.5s; /* Retraso de 1 segundo */
+}
+
+.benefits-of-synthetic .moving_cards_containers.intercepted .moving_card:nth-child(2) .image_container_moving::before {
+    transform: rotate(-6deg);
+    opacity: 1;
+    transition-delay: 0.5s;
+}
+
+/* Tercer elemento (2 segundos de retraso) */
+.benefits-of-synthetic .moving_cards_containers.intercepted .moving_card:nth-child(3) .image_container_moving {
+    transform: rotate(10deg);
+    opacity: 1;
+    transition-delay: 1s; /* Retraso de 2 segundos */
+}
+
+.benefits-of-synthetic .moving_cards_containers.intercepted .moving_card:nth-child(3) .image_container_moving::before {
+    transform: rotate(-6deg);
+    opacity: 1;
+    transition-delay: 1s;
+}
+@media only screen and (max-width:1440px) {
+    .benefits-of-synthetic .moving_cards_containers .moving_card {
+  
+     height: 140px;
+    }
+
+    .benefits-of-synthetic .description_benefit {
+     width: 38%;
+    }
+}
+
+@media only screen and (min-width:2250px) {
+    .benefits-of-synthetic .moving_cards_containers .moving_card {
+  
+     height: 270px;
+    }
+
+    .benefits-of-synthetic .description_benefit {
+     width: 40%;
+    }
+}
+
+@media only screen and (min-width:3150px) {
+  .benefits-of-synthetic {
+      min-height: auto;
+      padding: 5.5% 5.5% 0;
+  }
+
+  .benefits-of-synthetic .moving_cards_containers .moving_card .image_container_moving {
+    width: 10.5%;
+}
+}
+@media only screen and (min-width: 768px) and (max-width: 1024px) {
+  .benefits-of-synthetic  p.text.yellow.s.bold.bg_yellow_opaque{
+  width: 6%;
+  }
+}
+       
+@media only screen and (max-width:1024px) {
+  .benefits-of-synthetic{
+    min-height: unset;
+    padding-top: 10%;
+  }
+    .benefits-of-synthetic .hide_mobile{
+        display: none;
+    }
+
+    .benefits-of-synthetic .moving_card .image_container_moving {
+  
+     display: none;
+    }
+    .benefits-of-synthetic .moving_cards_containers .moving_card {
+  
+     flex-direction: column;
+     height: auto;
+    }
+
+    .benefits-of-synthetic .title_container{
+        display: flex;
+        width: 100%;
+       margin-bottom: 5%;
+
+    }
+
+    
+    .benefits-of-synthetic .bg_yellow_opaque{
+        padding: 0.25%;
+        border-radius: 25px;
+        width: 13%;
+        text-align: center;
+        margin-right:3%;
+        font-size: 14px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .benefits-of-synthetic .description_benefit{
+    width: 100%;
+    }
+
+    .benefits-of-synthetic p.text.l.regular {
+        text-align: center;
+        margin-bottom: 5%;
+    }
+
+    .benefits-of-synthetic{
+
+        padding-bottom: 2%;
+    
+    }
+    .center_bottom{
+    
+        margin-top: 10%;
+        margin-bottom: 10%;
+    }
+}
+@media only screen and (max-width:767px) {
+  .benefits-of-synthetic .moving_cards_containers .moving_card{
+  padding: 12% 0;
+  }
+  .benefits-of-synthetic .show_mobile{
+  display: inline-block;
+}
+}
+@media only screen and (max-width:380px) {
+    .center_bottom{
+    
+        margin-top: 6%;
+        margin-bottom: 10%;
+    }
+}
+
+  
+.benefits-of-synthetic .moving_cards_containers .moving_card .image_container_moving {
+    transition: all ease-in 0.5s;
+    width: 13.5%;
+    transform-origin: bottom left;
+    position: relative;
+    z-index: 1;
+    opacity: 0;
+    /* Inicialmente la rotación puede ser 0 o la que prefieras */
+    transform: rotate(0deg); 
+}
+
+@media only screen and (max-width:1440px) and (min-width:1600px) {
+    .benefits-of-synthetic .moving_cards_containers .moving_card .image_container_moving {
+        width: 15%;
+    }
+}
+
+
+@media only screen and (max-width:1440px) and (min-width:1024px) {
+    .benefits-of-synthetic .moving_cards_containers .moving_card .image_container_moving {
+        width: 13%;
+    }
+}
+
+.benefits-of-synthetic .moving_cards_containers .moving_card .image_container_moving::before {
+    transition: all ease-in 0.3s;
+    width: 100%;
+    transform-origin: bottom left;
+
+    position: absolute;
+    content: " ";
+    top: 0;
+    left: 0;
+    z-index: -1;
+    height: 100%;
+    border-radius: 30px;
+    opacity: 0;
+}
+
+/* * REGLA CLAVE: La animación ahora depende de que la propia tarjeta tenga la clase .intercepted
+ * Ya no necesitamos los selectores :nth-child() para el delay
+*/
+.benefits-of-synthetic .moving_card.intercepted .image_container_moving {
+    transform: rotate(10deg);
+    opacity: 1;
+    /* El delay se calcula a partir de la variable CSS que pasamos desde React */
+    transition-delay: calc(var(--delay-index) * 0.3s + 2); 
+}
+
+.benefits-of-synthetic .moving_card.intercepted .image_container_moving::before {
+    transform: rotate(-6deg);
+    opacity: 1;
+    transition-delay: calc(var(--delay-index) * 0.3s + 2);
+}
+
+.benefits-of-synthetic .title_container p.text.yellow.s.bold.bg_yellow_opaque {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

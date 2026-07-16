@@ -1,0 +1,201 @@
+.Bottom{
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 500px;
+    border-radius: 16px;
+    border: 1px solid #F8F7F361;
+    padding: 15px;
+    transition: ease-in-out 0.2s;
+    cursor: pointer;
+    padding-left: 30px;
+    font-family: "aeonik";
+}
+
+.Bottom.dark-border{
+   border-color: var(--black);
+}
+
+
+
+.Bottom:hover{
+  filter: brightness(0.8);
+  border-color: rgba(19, 19, 19, 0);
+}
+
+.Bottom.white{
+	background-color: var(--white);
+}
+
+.Bottom.black{
+	background-color: var(--black);
+}
+
+.Bottom.yellow{
+	background-color: var(--yellow);
+}
+
+.Bottom.black-opaque{
+	background-color: var(--gray-opacity);
+}
+
+.Bottom.yellow-opaque{
+	background-color: var(--yellow-opacity);
+}
+
+
+.Arrow{
+    border-radius: 50%;
+    aspect-ratio: 1;
+    width:40px ;
+    margin-left: 12px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+ .Arrow svg{
+      width:17px ;
+   aspect-ratio: 1;
+ }
+
+
+
+.Arrow.yellow{
+   background-color: var(--yellow);
+}
+
+.Arrow.white{
+   background-color: var(--white);
+}
+.Arrow.black{
+   background-color: var(--black);
+}
+
+.Arrow.arrow-yellow path{
+   fill: var(--yellow);
+}
+
+.Arrow.arrow-white path{
+   fill: var(--white);
+}
+.Arrow.arrow-black path{
+   fill: var(--black);
+}
+
+@media only screen and (min-width:768px) and (max-width: 1399px) {
+   .Bottom{
+      height: 50px;
+      border-radius: 12px;
+   }
+    .Arrow{
+    width:30px ;
+   margin-left: 12px;
+  }
+
+  .Arrow svg{
+   width:12px ;
+  }
+}
+
+@media only screen and (max-width: 1024px) {
+ .Arrow{
+    width:27px ;
+    margin-left: 15px;
+  }
+
+  .Arrow svg{
+   width:15px ;
+  }
+
+   .Bottom{
+   height: 50px;
+     padding: 17.5px 17.5px 17.5px 30px;
+    border-radius: 15px;
+  }
+}
+
+@media only screen and (max-width: 767px) {
+ .Arrow{
+    width:27px ;
+    margin-left: 12px;
+  }
+
+  .Arrow svg{
+   width:15px ;
+  }
+
+   .Bottom{
+   height: 45px;
+   /* padding: 17.5px 25.5px 17.5px 50px; */
+   padding: 17.5px 17.5px 17.5px 30px;
+    border-radius: 10px;
+  }
+}
+
+@media only screen and (min-width: 2250px) {
+   .Bottom {
+    
+      border: 1.5px solid rgba(248, 247, 243, .38);
+      border-radius: 20px;
+      max-width: 700px;
+      height: 90px;
+      padding: 17.5px 17.5px 17.5px 50px;
+   }
+    .Arrow{
+    width:40px ;
+    margin-left: 20px;
+  }
+
+  .Arrow svg{
+   width:20px ;
+  }
+
+
+}
+
+
+@media only screen and (min-width: 3150px) {
+   .Bottom {
+      border-radius: 40px;
+      max-width: 850px;
+      height: 130px;
+      padding: 20px 50px 20px 100px;
+
+   }
+
+       .Arrow{
+    width:65px ;
+    margin-left: 20px;
+  }
+
+  .Arrow svg{
+   width:30px ;
+  }
+}
+
+@media only screen and (max-width: 380px) {
+   .Bottom {
+    
+
+      height:45px;
+      padding: 10px;
+      padding-right: 20px;
+      padding-left: 30px;
+      border-radius: 10px;
+      min-width: 170px;
+   }
+    .Arrow{
+    width:30px ;
+    margin-left: 15px;
+    transform: translateX(10%);
+
+  }
+
+  .Arrow svg{
+   width:15px ;
+    margin-left: 7%;
+  }
+
+}

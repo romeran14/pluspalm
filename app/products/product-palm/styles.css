@@ -1,0 +1,55 @@
+.pin-container {
+  width: 100%;
+  height: auto; /* O una altura específica en px, pero no algo que lo saque del flujo */
+  position: relative; /* Puedes usar 'relative' si es necesario, pero nunca 'absolute' */
+}
+
+/* El canvas dentro del contenedor */
+.pin-container canvas {
+  width: 100%;
+  height: auto; /* Mantén la proporción */
+}
+
+.product-palm  .contact_banner {
+    border-radius: 40px 40px 0 0;
+    margin-top: -3%;
+}
+
+.product-palm section.section.section5.panel{
+  
+    padding-top: 0px !important;
+   /* background-color: var(--yellow); */
+
+}
+
+@media only screen  and (max-width: 1024px) {
+  .product-palm section.section.section5.panel{
+    padding-top: initial;
+    background-color: var(--white);
+
+  }
+
+  .product-palm .section5 {
+      padding-left: 0px;
+      padding-right: 0px;
+    
+  }
+
+   .product-palm .contact_banner {
+    border-radius: 15px 15px 0 0;
+    margin-top: -8%;
+}
+}
+
+#product-palm .contact_banner{
+    background-image: url("/images/product/product-palm/footer.webp");
+}
+@media only screen and (max-width: 767px) {
+    #product-palm .contact_banner{
+        background-image: url("/images/product/product-palm/footer_mobile.webp");
+    }
+
+    #product-palm{
+        overflow-x: hidden;
+    }
+}

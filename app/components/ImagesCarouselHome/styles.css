@@ -1,0 +1,108 @@
+.mySwiper_section5{
+  overflow: hidden;
+  width: 120%;
+  height: 380px;
+  display: flex;
+  margin: 1% 0;
+  position: relative;
+  left: -10%;
+  /* background-color: aqua; */
+}
+
+.mySwiper_section5 .wrapper_section5 {
+  display: flex;
+  position: relative;
+  will-change: transform;
+}
+
+.mySwiper_section5 .slide{
+     margin: 0 ; 
+     border-radius: 30px;
+     width: 18%;
+     aspect-ratio: 1.3;
+     will-change: transform;
+     overflow: hidden;
+     box-sizing: border-box;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     flex-shrink: 0;
+}
+
+.mySwiper_section5 .slide img{
+     width: 96%;
+     height: 96%;
+     object-fit: cover;
+     border-radius: 30px;
+     
+}
+
+@media only screen and (max-width:1605px) {
+    .mySwiper_section5{
+    height: 320px;
+    }
+
+}
+
+@media only screen and (max-width:1440px) {
+    .mySwiper_section5{
+    height: 300px;
+    }
+
+}
+
+@media only screen and (max-width: 1024px) {
+    .mySwiper_section5{
+        aspect-ratio: unset;
+        height: 250px;
+        width: 240%;
+        margin-bottom: 0;
+        left: -20%;
+        margin-top: 2%;
+        margin-bottom: 2.5%;
+    }
+
+    .mySwiper_section5 .slide{
+        border-radius: 15px;
+        width: 300px;
+        aspect-ratio:unset;
+        height: 250px;
+
+    }
+
+        .mySwiper_section5 .slide img{
+        border-radius: 15px;
+
+    }
+}
+
+@media only screen and (max-width:767px) {
+    .mySwiper_section5{
+        margin-top: 2.5%;
+        margin-bottom: 0;
+         height: 300px;
+    }
+
+}
+
+@media only screen and (min-width:2250px) {
+    .mySwiper_section5{
+    height: 600px;
+    }
+
+    .mySwiper_section5 .slide img{
+        border-radius:45px;
+
+    }
+}
+
+@media only screen and (min-width:3150px) {
+    .mySwiper_section5{
+    height: 760px;
+    }
+
+    .mySwiper_section5 .slide img{
+        border-radius:60px;
+
+    }
+}

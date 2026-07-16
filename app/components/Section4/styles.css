@@ -1,0 +1,186 @@
+.section4 {
+    background-color: var(--white);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.black_container{
+    background-color: var(--black);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    max-height: 100%;
+    margin: auto;
+    width: 100%;
+    height: 100vh ;
+    padding: 40px;
+}
+
+.swiper_section4{
+    height: auto;
+}
+
+
+
+@media only screen and (max-width: 767px) {
+    .black_container {
+
+        padding: 20px;
+    }
+}
+
+.swiper {
+  width: 100%;
+  height: 100%;
+}
+
+.swiper-slide {
+
+
+  /* Center slide text vertically */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.header_section4{
+   margin-top: 5%;
+   text-align: center;
+}
+
+.swiper-slide {
+    height: 92%;
+    border-radius: 20px;
+}
+
+
+.card_blur{
+  padding-inline: 35px;
+  padding-top: 20px;
+  margin-top: auto;
+  margin-bottom: 0;
+  position: relative;
+    backdrop-filter: blur(7px);
+  background-color: #ffffff50;
+  border-radius: 10px;
+  height: auto; /* Elimina la altura fija inicial */
+  max-height: 70px; /* Ajusta la max-height para la transición */
+   transition: max-height ease-in-out 0.35s, padding-bottom ease-in-out 0.35s; /* Asegura la transición del padding */
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.card_blur.open{
+  max-height: 500px; 
+  padding-bottom: 54px;
+}
+
+.card_blur p{
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.swipe-card{
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    padding: 10px;
+    will-change: transform, opacity;
+}
+
+.svg_arrow{
+    position: absolute;
+    aspect-ratio: 1;
+    width: 54px;
+    right: 10px;
+    bottom: 10px;
+     transition: ease-in-out 0.35s;
+     rotate: 180deg;
+}
+
+.card_blur.open .svg_arrow{
+
+  rotate: 0deg;
+}
+
+.hide-opacity{
+     transition: opacity ease-in-out 0.4s;
+  opacity: 0;
+}
+
+.card_blur.open .hide-opacity{
+
+ opacity: 1;
+}
+
+
+.swiper-scrollbar-drag {
+    background-color: var(--yellow);
+}
+.swiper-scrollbar.swiper-scrollbar-horizontal {
+    background-color: rgba(255, 255, 255, 0.26);
+    
+}
+
+@media only screen and (max-width:1440px) {
+  .svg_arrow{
+      width: 50px;
+  }
+}
+
+@media only screen and (max-width:768px) {
+  .svg_arrow{
+      width: 48px;
+  }
+    .section4 {
+      
+      margin-bottom: 0;
+  }
+}
+
+@media only screen and (min-width:2250px) {
+  .header_section4 {
+      
+      margin-top: 4%;
+  }
+
+  .key_benefits {
+    margin: 2% 0;
+  }
+
+  .card_blur{
+    border-radius: 15px;
+    max-height: 85px; /* Ajusta la max-height para la transición */
+
+  }
+
+}
+
+@media only screen and (min-width:3150px) {
+
+  .card_blur{
+    border-radius: 15px;
+    max-height: 100px; /* Ajusta la max-height para la transición */
+
+  }
+
+    .svg_arrow{
+      width: 75px;
+  }
+
+}

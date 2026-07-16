@@ -1,0 +1,327 @@
+.better-performance{
+    padding: 3% 0;
+    min-height: 100vh;
+    width: calc(100% - 30px) ;
+    margin: auto;
+}
+.better-performance .header_better-performance {
+    text-align: center;
+
+}
+
+.better-performance .header_better-performance svg{
+    width: 2.75%;
+    margin-inline: 1%;
+    aspect-ratio: 1.125;
+}
+
+.better-performance .desc_text{
+   width: 44%;
+   margin: 1.5% auto;
+   text-align: center;
+   
+}
+
+    .better-performance   .show_on_mobile{
+    display:none;
+    }
+
+        .better-performance   .hide_on_mobile{
+    display:block;
+    }
+
+.better-performance .divided_container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    aspect-ratio: 3.15;
+    width: 100%;
+    margin-top: 3%;
+}
+
+.better-performance .divided_container .better_performance_image{
+    width: 40%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 40px;
+}
+
+.better-performance .yellow_card{
+   width: 58%;
+   height: 100%;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   flex-direction: column;
+   padding: 3%;
+   background-color: var(--yellow);
+    border-radius: 40px;
+}
+
+.better-performance .card_upper_text{
+    text-align: left;
+  
+    width: 100%;
+}
+
+.better-performance .card_upper_text span{
+    padding: 1% 2.5%;
+    border: 1px solid var(--white);
+    border-radius: 30px;
+}
+
+.better-performance .leaf{
+    width: 6.5%;
+    aspect-ratio: 1;
+    margin-left: 2%;
+
+}
+
+.better-performance .card_lower_text{
+    width: 100%;
+}
+
+.better-performance .card_lower_text span{
+    color: var(--white);
+}
+
+@media only screen and (min-width: 1540px) and (max-width: 1650px) {
+    .better-performance{
+        min-height: auto;
+    }
+    .better-performance .divided_container {
+        aspect-ratio: 4.15;
+    }
+}
+
+@media only screen and (min-width: 1440px) and (max-width: 1540px) {
+    .better-performance .divided_container {
+        aspect-ratio:3.5;
+    }
+
+    .better-performance .header-of-divided-container{
+        font-size: 4vw !important;
+    }
+
+    .better-performance {
+        min-height: 80vh;
+    }
+}
+@media only screen and (min-width: 1025px) and (max-width: 1650px) {
+   .better-performance{
+        margin-top: 10px;
+        margin-bottom: 10px;
+        width: calc(100% - 20px) ;
+    }
+
+    .better-performance .yellow_card h4.text.white.l.regular{
+        font-size: 55px;
+    }
+}
+
+@media only screen  and (max-width: 1024px) {
+    .better-performance{
+        margin-top: 10%;
+        margin-bottom: 0%;
+        width: calc(100% - 20px) ;
+    }
+
+    .better-performance .divided_container{
+        flex-direction: column;
+        aspect-ratio: unset;
+    }
+
+    .better-performance .header_better-performance svg{
+    display: none;
+        }
+
+     .better-performance   .show_on_mobile{
+        display:block;
+     }
+
+    .better-performance   .hide_on_mobile{
+        display:none;
+     }
+
+     .better-performance .desc_text{
+        width: 90%;
+        margin: 3% auto;
+    }
+
+    .better-performance .divided_container .better_performance_image{
+        width: 100%;
+        height: unset;
+        object-fit: cover;
+        border-radius: 15px;
+        aspect-ratio: 2.75;
+        margin-bottom: 2.5%;
+    }
+
+    .better-performance .yellow_card{
+        width: 100%;
+        height:unset;
+        padding: 7%;
+        border-radius:15px;
+        aspect-ratio: 1.75;
+
+    }
+
+    .better-performance .yellow_card h4.text.white.l.regular{
+        font-size: 58px;
+    }
+
+}
+
+@media only screen and (min-width:800px) and (max-width: 1024px) and (min-height:600px) and (max-height: 768px) {
+    .better-performance .yellow_card {
+        height: 65vh;
+    }
+    .better-performance .yellow_card h4.text.white.l.regular{
+        font-size: 7.25vw ;
+    }
+       .better-performance   .show_on_mobile{
+    display:none;
+    }
+
+        .better-performance   .hide_on_mobile{
+    display:block;
+    }
+}
+
+@media only screen and (max-width: 767px) {
+    .better-performance{
+        margin-top: 15%;
+        margin-bottom: 5%;
+        width: calc(100% - 15px) ;
+        height: auto;
+        min-height: auto;
+    }
+
+    .better-performance .divided_container{
+        aspect-ratio: unset;
+    }
+
+    .better-performance .desc_text{
+        width: 95%;
+        margin: 5% auto;
+    }
+
+        .better-performance .yellow_card{
+        border-radius:15px;
+        aspect-ratio: unset;
+        gap: 0.8rem;
+
+    }
+
+    .better-performance .yellow_card h4.text.white.l.regular{
+        font-size: 30px;
+    }
+
+    .better-performance p.text.white-opaque.s.regular.card_lower_text, .better-performance .card_upper_text{
+        font-size: 14px;
+
+    }
+
+        .better-performance p.text.white-opaque.s.regular.card_lower_text br, .better-performance .card_upper_text br{
+        display: none;
+        
+    }
+
+    .better-performance .card_upper_text span{
+    padding: 0.6% 2.25%;
+    border: 1px solid var(--white);
+    border-radius: 30px;
+}
+}
+
+@media only screen and (max-width: 479px) {
+
+    .better-performance .yellow_card{
+        aspect-ratio: 1.36;
+        gap: unset;
+    }
+
+}
+
+@media only screen and (max-width: 380px) {
+    .better-performance{
+        margin-top: 5%;
+        margin-bottom: 10%;
+        width: calc(100% - 15px) ;
+    }
+
+    .better-performance .desc_text{
+        width: 95%;
+        margin: 3.5% auto;
+    }
+
+        .better-performance .yellow_card{
+        aspect-ratio: 1.36;
+
+    }
+
+    .better-performance .yellow_card h4.text.white.l.regular{
+        font-size: 25px !important;
+    }
+
+    .better-performance p.text.white-opaque.s.regular.card_lower_text, .better-performance .card_upper_text{
+        font-size: 14px;
+
+    }
+
+
+
+    .better-performance .card_upper_text span{
+    padding: 0.4% 2%;
+ 
+    border-radius: 15px;
+}
+}
+
+
+
+@media only screen and (min-width: 2050px) and (max-width: 2250px) {
+        .header-of-divided-container{
+            font-size: 4.5vw !important;
+        }
+        .better-performance .desc_text{
+        width: 46%;
+
+    }
+}
+@media only screen and (min-width: 2250px) {
+       .better-performance .yellow_card h4.text.white.l.regular{
+        font-size: 4.5vw;
+    }
+
+        .better-performance .yellow_card{
+
+        border-radius:80px;
+
+    }
+
+        .better-performance .divided_container .better_performance_image{
+        border-radius: 80px;
+       
+    }
+
+        .better-performance .desc_text{
+        width: 53%;
+
+    }
+}
+
+@media only screen and (max-width: 340px) {
+ 
+    .better-performance p.desc_text{
+        font-size: 12px !important;
+        line-height: 1.15rem;
+    }
+
+}
+
+@media only screen and (min-width:3150px) and (max-width:3600px) and (min-height:2500px) and (max-height:2560px) {
+    .better-performance{
+        min-height: auto;
+    }
+}

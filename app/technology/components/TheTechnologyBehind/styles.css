@@ -1,0 +1,491 @@
+
+.the_technology_behind {
+    /* height: 2.6vh; */
+    min-height: 2.6vh;
+    display: block;
+    padding-top: 5%;
+}
+
+
+.the_technology_behind .header_section.l {
+    text-align: center;
+    width: 100%;
+    max-width: 100%;
+    margin-top: auto;
+}
+
+
+.the_technology_behind .path_svg.first_path,
+.the_technology_behind .path_svg.second_path {
+    width: 95%;
+    margin-right: 0;
+}
+
+.the_technology_behind .first_phase,
+.the_technology_behind .second_phase {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 2.5%;
+}
+
+
+/* NOTA: Hay un doble espacio antes de .draw_svg_container. Es válido en CSS (se trata como uno solo), pero podría ser un error tipográfico. */
+.the_technology_behind .draw_svg_container {
+    width: 100%;
+    height: 100%;
+    padding: 7.5%;
+}
+
+.the_technology_behind .first_show {
+    width: 25%;
+    font-size: 50px;
+}
+
+.the_technology_behind .svg_horizontal_container {
+    flex: 1;
+    position: relative;
+    height: 124px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.the_technology_behind .first_phase {
+    width: 100%;
+}
+
+.the_technology_behind .tech_box {
+    width: 35.05%;
+}
+
+.the_technology_behind .vertical-path {
+    aspect-ratio: .0208333;
+    margin: auto;
+    /* width: 2.75px; */
+    width: 0.4%;
+    display: block;
+    margin-left: 57%;
+}
+
+.the_technology_behind .mini_box.first_box {
+    background-color: var(--white);
+}
+
+.the_technology_behind .images_container {
+    display: flex;
+    justify-content: space-between;
+    margin: 4% 0;
+    flex-wrap: nowrap;
+}
+
+/* Estos selectores son candidatos a ser purgados si los nombres de clase se generan dinámicamente. */
+.the_technology_behind .first_phase .images_container .image_1 {
+    width: 57%;
+}
+
+.the_technology_behind .first_phase .images_container .image_2 {
+    width: 39%;
+}
+
+.the_technology_behind .image_3 {
+    width: 100%;
+}
+
+.the_technology_behind .images_container .image_4 {
+    width: 63%;
+}
+
+.the_technology_behind .images_container .image_5 {
+    width: 31%;
+}
+
+.the_technology_behind .svg_horizontal_container .first_hollow_circle,
+.the_technology_behind .svg_horizontal_container .second_hollow_circle {
+    position: absolute;
+    left: 0;
+    height: 100%;
+    aspect-ratio: 1;
+    top: 0;
+    background-color: var(--white);
+}
+
+.the_technology_behind .svg_horizontal_container .first_full_circle {
+    position: absolute;
+    left: 45%;
+    height: 100%;
+    aspect-ratio: 1;
+    top: 0;
+    transform-origin: center center;
+}
+
+.the_technology_behind .brown_card {
+    background-color: var(--yellow);
+    padding: 5%;
+    border-radius: 20px;
+}
+
+.the_technology_behind .text_div {
+    padding: 5%;
+}
+
+.the_technology_behind .second_box {
+    margin: 4% 0;
+}
+
+.the_technology_behind .advanced_in {
+    margin-bottom: 2.5%;
+    width: 100%;
+    margin-left: 0;
+    font-size: 35px;
+    padding-left: 0;
+}
+
+.the_technology_behind .curve_path {
+    aspect-ratio: calc(1171/362);
+    width: 80%;
+    margin: auto;
+    margin-left: 5%;
+    display: block;
+}
+
+.the_technology_behind .second_phase {
+    width: 100%;
+}
+
+.the_technology_behind .second_show {
+    width: 25%;
+    font-size: 50px;
+}
+
+.the_technology_behind .svg_horizontal_container .second_hollow_circle {
+    position: absolute;
+    left: 0;
+    height: 100%;
+    aspect-ratio: 1;
+    top: 0;
+    background-color: var(--white);
+}
+
+.the_technology_behind .svg_horizontal_container .second_full_circle {
+    position: absolute;
+    left: 45%;
+    height: 100%;
+    aspect-ratio: 1;
+    top: 0;
+    transform-origin: center center;
+}
+
+.the_technology_behind .third_box {
+    margin-bottom: 4%;
+}
+
+.the_technology_behind .image_pests {
+    width: 13%;
+    margin-right: 0;
+    margin-left: auto;
+    display: block;
+}
+
+.the_technology_behind .simpler_box {
+    padding: 6%;
+    border: 1px solid var(--yellow);
+    border-radius: 20px;
+}
+
+.the_technology_behind .additionally {
+   font-size: 1.6rem;
+}
+
+.the_technology_behind .text_last_box{
+    font-size: 1.55rem;
+    color: rgba(252, 246, 236, 1);
+    margin-top: 1rem;
+}
+.the_technology_behind .last_box {
+    margin: 5% 0;
+}
+
+.the_technology_behind .text_last_box span {
+    font-weight: 400;
+}
+
+.the_technology_behind .only-mobilex {
+    display: none !important;
+}
+
+.the_technology_behind .hide_mobile {
+    display: block;
+}
+
+.the_technology_behind .center_container {
+    display: none;
+}
+
+
+/* --- Media Queries --- */
+
+/* RECOMENDACIÓN: Considera un enfoque "mobile-first". Define primero los estilos para móviles
+   y luego usa `min-width` para añadir o modificar estilos para pantallas más grandes.
+   Esto suele simplificar la lógica y evitar el uso de `!important`. */
+
+@media only screen and (min-width: 1440px) and (max-width: 1600px) {
+    .the_technology_behind .first_show,
+    .the_technology_behind .second_show {
+        font-size: 37px !important;
+    }
+
+    .the_technology_behind .svg_horizontal_container {
+        height: 100px;
+    }
+
+    /* Selector muy específico. Es frágil. Si cambias una clase en el HTML, el estilo se romperá. */
+    .the_technology_behind p.text.white.l.regular.header_last_box {
+        font-size: 40px !important;
+    }
+
+    .the_technology_behind .advanced_in {
+        font-size: 30px;
+    }
+}
+
+/* ADVERTENCIA: Esta regla y la anterior se aplican ambas en 1440px. El resultado final dependerá del orden en el archivo. */
+@media only screen and (min-width: 1024px) and (max-width: 1440px) {
+    .the_technology_behind .first_show,
+    .the_technology_behind .second_show {
+        font-size: 32px !important;
+        white-space: nowrap;
+    }
+
+    .the_technology_behind .svg_horizontal_container {
+        height: 70px !important;
+    }
+
+    .the_technology_behind p.text.white.l.regular.header_last_box {
+        font-size: 35px !important;
+    }
+
+    .the_technology_behind .advanced_in {
+        font-size: 25px;
+    }
+}
+
+@media only screen and (min-width: 2150px) {
+    .the_technology_behind .first_show,
+    .the_technology_behind .second_show {
+        font-size: 2.7vw !important;
+    }
+
+    .the_technology_behind .svg_horizontal_container {
+        height: 6vw !important;
+    }
+
+    .the_technology_behind p.text.white.l.regular.header_last_box {
+        font-size: 2.7vw !important;
+    }
+
+    .the_technology_behind .advanced_in {
+        font-size: 1.8vw;
+    }
+
+    .the_technology_behind .brown_card {
+        border-radius: 40px;
+    }
+
+    .svg_horizontal_container .second_hollow_circle {
+        width: 5vw;
+    }
+
+    .the_technology_behind h2.text.yellow.l.regular.header_section {
+        font-size: 4vw;
+    }
+}
+
+/* Estilos para pantallas más pequeñas / móviles */
+@media only screen and (max-width: 1024px) {
+    .the_technology_behind .header_section.l,
+    .svg_horizontal_container,
+    .the_technology_behind .curve_path {
+        display: none !important;
+    }
+
+    .the_technology_behind .first_phase,
+    .the_technology_behind .second_phase {
+        justify-content: space-between;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .the_technology_behind .tech_box {
+        width: 100%;
+    }
+
+    .the_technology_behind .first_show,
+    .the_technology_behind .second_show {
+        width: 100%;
+        font-size: 30px;
+        text-align: center;
+        margin-bottom: 2.55%;
+        margin-top: 2.5%;
+    }
+
+    svg.path_svg.first_path,
+    svg.path_svg.second_path {
+        display: none;
+    }
+
+    .the_technology_behind .only-mobilex {
+        display: block !important;
+    }
+
+    .yellow_on_mobile {
+        color: var(--yellow);
+        font-size: 18px !important;
+    }
+
+    .on_of_the_largest,
+    .after_vertica_path {
+        text-align: center;
+    }
+
+    .after_vertica_path {
+        width: 92%;
+        margin: auto;
+        margin-bottom: 10%;
+        margin-top: 5%;
+    }
+
+    .the_technology_behind .draw_svg_container {
+        padding: 5px;
+    }
+
+    .the_technology_behind .vertical-path {
+        display: block;
+        margin-left: unset;
+        margin: auto;
+        aspect-ratio: .1;
+        width: 10.45px;
+    }
+
+    .the_technology_behind .hide_mobile {
+        display: none;
+    }
+
+    .the_technology_behind p.text.white.l.regular.header_last_box {
+        font-size: 30px !important;
+        margin-bottom: 5%;
+    }
+
+    .the_technology_behind .text_last_box {
+        font-size: 18px !important;
+        width: 97.3%;
+    }
+
+    .the_technology_behind .last_box {
+        position: relative;
+        margin-top: 0;
+        margin-bottom: 10%;
+    }
+
+    .the_technology_behind .image_pests {
+        position: absolute;
+        right: 6%;
+        top: 15%;
+        width: 9%;
+    }
+
+    .the_technology_behind .second_box,
+    .the_technology_behind .third_box {
+        padding: 3.5%;
+        padding-top: 3.5%;
+        margin-bottom: 0;
+    }
+
+    .the_technology_behind .third_box .images_container {
+        margin: 0;
+    }
+
+    .the_technology_behind .third_box {
+        position: relative;
+    }
+
+    .the_technology_behind .text_div {
+        padding: 5% 0;
+    }
+
+    .the_technology_behind .center_container {
+        width: 100%;
+        position: absolute;
+        top: -15%;
+        left: 0;
+        right: 0;
+        display: flex;
+        justify-content: center;
+    }
+
+    .the_technology_behind svg.third_full_circle.only_mobilex {
+        margin: auto;
+        display: block;
+        width: 23%;
+    }
+
+    .the_technology_behind .advanced_in {
+        font-size: 20px;
+    }
+
+    .the_technology_behind .third_box p.text.white.s.regular {
+        font-size: 20px;
+        padding-inline: 3%;
+    }
+
+    .the_technology_behind {
+        padding-bottom: 100px;
+    }
+
+    .the_technology_behind .first_phase .images_container .image_1 {
+        width: 58%;
+    }
+
+    .the_technology_behind .first_phase .images_container .image_2 {
+        width: 40%;
+    }
+
+    .the_technology_behind .images_container .image_4 {
+        width: 64%;
+    }
+
+    .the_technology_behind .images_container .image_5 {
+        width: 33%;
+    }
+
+    .text_div p.text.white.xxs.regular {
+        font-size: 18px !important;
+    }
+
+    .the_technology_behind .simpler_box .additionally {
+        font-size: 18px !important;
+    }
+}
+
+@media only screen and (max-width: 767px) {
+    .the_technology_behind .vertical-path {
+        aspect-ratio: .07;
+        width: 4.45px;
+    }
+
+    .the_technology_behind .last_box .text_last_box {
+        font-size: 14px !important;
+    }
+
+    .yellow_on_mobile {
+        color: var(--yellow);
+        font-size: 14px !important;
+    }
+
+    .the_technology_behind .simpler_box .additionally {
+        font-size: 14px !important;
+    }
+
+    .text_div p.text.white.xxs.regular {
+        font-size: 14px !important;
+    }
+}

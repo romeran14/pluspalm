@@ -1,0 +1,273 @@
+.banner-about-us{
+
+    background-color: var(--white);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    backdrop-filter: br;
+    width: 100%  ;
+    height: 100vh ;
+    margin-inline: auto;
+    position: relative;
+    background-image: url("/images/about-us/banner.webp");
+}
+
+.banner-about-us .scroll_down{
+    position: absolute;
+    bottom: 2%;
+    padding: 0;
+    padding-left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    transform: translateY(150%);
+    will-change: transform;
+}
+
+.banner-about-us .scroll-lotti .scroll-lotti-text{
+  letter-spacing: 0.4rem;
+  text-transform: uppercase;
+  margin-top: 5%;
+}
+
+.banner-about-us .scroll-lotti .lotti_scroll_down{
+   width: 34px;
+    height: 34px;
+    margin: auto;
+    display: block;
+}
+
+
+
+
+@media only screen and (max-width: 1024px) {
+    .banner-about-us .scroll_down{
+        display: none;
+    }
+}
+@media only screen and (min-width: 768px) and (max-width: 1024px) {
+    .banner-about-us{
+        background-position: center;
+    }
+}
+@media only screen and (max-width: 767px) {
+    .banner-about-us{
+        background-image: url("/images/about-us/banner_bg.webp");
+    }
+}
+
+.banner-about-us .banner_card{
+
+    background-color: var(--black);
+    border-radius: 15px;
+    padding: 32px  ;
+    max-width: 507px;
+    position: absolute;
+    right: 30px;
+    bottom: 30px;
+    transform:  translateX(20%);
+    opacity: 0;
+    will-change: transform, opacity;
+    
+}
+
+.banner-about-us .banner_header{
+   line-height: 0.85em !important;
+}
+.banner-about-us .text-container_about_us {
+
+    position: absolute;
+    top:150px;
+    left: 4%;
+    transform:  translateY(-20%);
+    opacity: 0;
+    will-change: transform, opacity;
+    /* width: 65%; */
+}
+@media only screen and (max-width:1440px) {
+    .banner-about-us .text-container_about_us{
+        top: 180px;
+    }
+ 
+}
+
+@media only screen and (max-width:1440px) and (min-height:700px) and (max-height:900px) {
+    .banner-about-us .text-container_about_us{
+        top: 250px;
+    }
+ 
+}
+@media only screen and (min-width:800px) and (max-width:980px) {
+   .banner-about-us h1.text.white.xl.regular.banner_header{
+        text-align: left;
+        padding-left: 5%;
+    }
+}
+@media only screen and (min-width: 768px) and (max-width: 1024px) {
+    .banner-about-us .text-container_about_us{
+        top: 35%;
+    }
+}
+@media only screen and (max-width: 1023px) {
+    .banner-about-us .text-container_about_us{
+        left: unset;
+        width: 100%;
+        text-align: center;
+    }
+    .banner-about-us .text_image_seq{
+        text-align: center;
+       
+    }
+
+    .banner-about-us .scroll_down{
+        display: none;
+    }
+
+
+
+}
+
+@media only screen and (min-width: 767px) and  (max-height:980px) {
+     .banner-about-us .banner_card{
+       border-radius: 15px;
+        padding: 20px  ;
+        max-width: 400px;
+        right: 15px;
+        bottom: 15px;  
+    }
+
+
+}
+
+@media only screen and (min-width: 767px) and  (max-width:1024px) {
+ 
+
+    .banner-about-us h1.text.white.xl.regular.banner_header{
+        font-size: 5vw;
+    }
+
+}
+ 
+
+
+@media only screen and (max-width: 767px) {
+    .banner-about-us .scroll_down{
+        display: none;
+    }
+
+    .banner-about-us .banner_header{
+        text-align: center;
+        font-size: 45px !important;
+        margin-inline: auto;
+     
+    }
+
+    .banner-about-us .banner_card{
+        bottom: 1.5%;
+        right: 2.5%;
+        left: 2.5%;
+      
+        
+    }
+}
+
+@media only screen and (min-width: 2050px) and (max-width: 2250px) {
+    .banner-about-us .text-container_about_us{
+        top: 275px;
+    }
+}
+
+@media only screen and (min-width: 2250px) {
+    .banner-about-us .text-container_about_us{
+        top: 15%;
+    }
+
+    .banner-about-us .banner_card{
+        border-radius: 30px;
+        padding: 2%  ;
+        max-width:800px;
+        right: 1%;
+        bottom: 2%;
+        transform:  translateX(20%);
+        opacity: 0;
+        will-change: transform, opacity;
+
+    }
+
+    .banner-about-us .scroll-lotti .lotti_scroll_down{
+         width: 55px;
+        height: 55px;
+    }
+}
+
+@media only screen and (min-width: 3150px) and (min-width: 3550px) {
+     .banner-about-us .text-container_about_us{
+        top: 25%;
+    }
+}
+@media only screen and (min-width: 3150px) {
+
+   .banner-about-us .text-container_about_us{
+        top: 20%;
+    }
+
+    .banner-about-us .banner_card{
+
+        max-width:1200px;
+        right: 1%;
+        bottom: 2%;
+    }
+
+    .banner-about-us .scroll-lotti .lotti_scroll_down{
+        width: 85px;
+        height: 85px;
+    }
+}
+
+@media only screen and (min-width: 3150px) and (max-width: 3550px) {
+     .banner-about-us .text-container_about_us{
+        top: 25%;
+    }
+}
+
+@media only screen and (max-width:380px) {
+    .banner-about-us .banner_card text .white .xs .medium {
+        font-size: 15px;
+    }
+
+    .banner-about-us .banner_card{
+        bottom: 1.5%;
+        right: 2.5%;
+        left: 2.5%;
+        padding: 17.5px  ;
+        
+    }
+
+    .banner-about-us .banner_header{
+        font-size: 32px !important;
+    }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 775px) and (min-height: 480px) and (max-height: 550px) {
+     .banner-about-us .banner_header{
+        font-size: 50px !important;
+        padding-left: 2.5%;
+        text-align: left;
+     }
+        .banner-about-us .banner_card  {
+        transform: scale(0.75);
+        transform-origin: bottom right;
+    }
+}
+
+@media only screen and (min-width: 520px) and (max-width: 775px) and (min-height: 480px) and (max-height: 550px) {
+     .banner-about-us .banner_header{
+        font-size: 40px !important;
+        text-align: center;
+        transform: translateY(-30%);
+     }
+        .banner-about-us .banner_card  {
+        transform: scale(0.6);
+        transform-origin: bottom right;
+    }
+}

@@ -1,0 +1,233 @@
+.you-can-see {
+  width: 100%;
+  padding-inline: 15px;
+  aspect-ratio: 2.376237623762376;
+  background-color: var(--white);
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 7%;
+}
+
+.you-can-see .corner_text {
+    border-radius: 28px;
+    padding: 1.75% 4%;
+    border: 1px solid var(--white);
+    display: block;
+    margin-left: 0;
+    margin-right: auto;
+    width: fit-content;
+    margin-bottom: 4%;
+}
+
+.you-can-see .yellow_card {
+  background-color: var(--yellow);
+  padding: 3.25%;
+  width: 42%;
+  border-radius: 30px;
+}
+
+.you-can-see .card_header {
+    margin-bottom: 4%;
+    font-size: 50px;
+}
+
+
+
+.you-can-see .card_description {
+    margin-bottom: 15%;
+    width: 85%;
+  
+}
+
+.you-can-see .three_picture {
+    width: 56.5%;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+ 
+}
+
+.you-can-see .mini_divided {
+  display: flex;
+  height: 31%;
+  gap: 2%;
+}
+
+.you-can-see .main_image_1,
+.you-can-see .mini_image_2,
+.you-can-see .mini_image_3 {
+  border-radius: 30px;
+  object-fit: cover;
+}
+
+.you-can-see .main_image_1 {
+  height: 66%;
+}
+
+.you-can-see .mini_image_2,
+.you-can-see .mini_image_3 {
+  width: 100%;
+
+  
+}
+
+.you-can-see .mini_image_2 {
+  width: 65.5%;
+}
+
+.you-can-see .mini_image_3 {
+  flex: 1;
+}
+
+@media only screen and (max-width: 1600px) {
+    .you-can-see .card_header {
+        font-size: 37px;
+    }
+}
+
+@media only screen and (max-width: 1440px) {
+    .you-can-see .card_header {
+        font-size: 30px;
+    }
+}
+@media only screen and (min-width: 2050px) and (max-width: 2250px) {
+       .you-can-see .card_header {
+        font-size: 55px;
+        margin-bottom: 7%;
+        margin-top: 7%;
+    }
+
+    p.text.white-opaque.s.regular.card_description{
+        font-size: 35px;
+        width: 90%;
+    }
+}
+@media only screen and (min-width: 2250px) {
+    .you-can-see .card_header {
+        font-size: 2.5vw;
+    }
+
+
+
+    .you-can-see .corner_text {
+        border-radius: 56px;
+        padding: 1.75% 4%;
+        border: 1.5px solid var(--white);
+        display: block;
+        margin-left: 0;
+        margin-right: auto;
+        width: fit-content;
+        margin-bottom: 4%;
+      
+    }
+
+    .you-can-see {
+    margin-top: 4%;
+    }
+    .you-can-see .main_image_1,
+    .you-can-see .mini_image_2,
+    .you-can-see .mini_image_3 {
+        border-radius: 60px;
+        object-fit: cover;
+    }
+        .you-can-see .yellow_card {
+        border-radius: 60px;
+    }
+
+}
+
+@media only screen and (min-width: 3150px) {
+    .you-can-see .main_image_1,
+    .you-can-see .mini_image_2,
+    .you-can-see .mini_image_3 {
+        /* border-radius: 80px; */
+        border-radius: 60px;
+        object-fit: cover;
+    }
+        .you-can-see .yellow_card {
+               border-radius: 60px;
+        /* border-radius: 80px; */
+    }
+}
+
+@media only screen and (max-width: 1024px) {
+    .you-can-see {
+        flex-direction: column-reverse;
+        margin-top: 11%;
+        margin-bottom: 0;
+            padding-left: 10px;
+        padding-right: 10px;
+
+    }
+
+    .you-can-see .three_picture {
+        width: 100%;
+        height: auto;
+        justify-content: flex-start;
+        gap: 3%;
+        margin-bottom: 3%;
+        flex-direction: column-reverse;
+    }
+
+    .you-can-see .mini_divided {
+        height: 115px;
+        gap: 2.5%;
+    }
+    .you-can-see .mini_image_3 {
+        height: 100%;
+        width: 20%;
+        flex: 1;
+    }
+
+    .you-can-see .main_image_1{
+        height: 171px;
+        width: 100%;
+    }
+    .you-can-see .yellow_card {
+        width: 100%;
+        margin-bottom: 7%;
+        padding: 6%;
+    }
+
+        .you-can-see .main_image_1,
+    .you-can-see .mini_image_2,
+    .you-can-see .mini_image_3 {
+        border-radius: 15px;
+        object-fit: cover;
+    }
+        .you-can-see .yellow_card {
+        border-radius: 15px;
+    }
+   
+    .you-can-see .card_header {
+        font-size: 30px;
+        margin-bottom: 3%;
+    }
+
+    .you-can-see .card_header br {
+        display: none;
+    }
+    .you-can-see .card_description {
+        margin-top: 5%;
+        margin-bottom: 5%;
+        width: 100%;
+        font-size: 14px;
+    }
+
+
+}
+
+@media only screen and (max-width: 380px) {
+ .you-can-see .card_header {
+        font-size: 21px;
+        margin-bottom: 3%;
+    }
+}
+
+@media only screen and (min-width: 1440px) and (max-width: 1650px) {
+    .you-can-see .card_description {
+        margin-bottom: 10%;
+
+    
+    }
+}

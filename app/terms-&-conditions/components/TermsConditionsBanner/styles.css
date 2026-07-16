@@ -1,0 +1,139 @@
+.banner-terms_conditions{
+
+    background-color: var(--white);
+    background-size: cover;
+    background-position: center;
+    width: 100% ;
+    height: 100vh  ;
+    margin-inline: auto;
+    position: relative;
+    background-image: url("/images/legal/banner-terms-conditions.webp");
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.banner-terms_conditions .show_mobile{
+    display: none;
+}
+
+.banner-terms_conditions .scroll_down{
+    position: absolute;
+    bottom: 2%;
+    padding: 0;
+    padding-left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.banner-terms_conditions .scroll-lotti .scroll-lotti-text{
+  letter-spacing: 0.4rem;
+  text-transform: uppercase;
+  margin-top: 5%;
+}
+
+.banner-terms_conditions .scroll-lotti .lotti_scroll_down{
+   width: 35px;
+    height: 35px;
+    margin: auto;
+    display: block;
+}
+
+
+
+
+@media only screen and (max-width: 767px) {
+    .banner-terms_conditions{
+        background-image: url("/images/legal/banner-terms-conditions_mobile.webp");
+        margin-bottom: 5px;
+        height: 548px ;
+    }
+
+    .banner-terms_conditions .show_mobile{
+        display: inline-block;
+    }
+
+}
+
+
+
+
+.banner-terms_conditions .text-container_terms-conditions {
+    transform:  translateY(-20%);
+    opacity: 0;
+    will-change: transform, opacity;
+}
+
+@media only screen and (min-width:1024px) and (max-width: 1600px) {
+    .banner-terms_conditions .text-container_terms-conditions{
+        bottom: 6%;
+    }
+ 
+}
+
+@media only screen and (max-width: 1024px) {
+    .banner-terms_conditions .text-container_terms-conditions{
+        width: 100%;
+        text-align: center;
+        /* //margin-inline: auto; */
+    }
+    .banner-terms_conditions .text_image_seq{
+        text-align: center;
+       
+    }
+
+    .scroll_down{
+        display: none;
+    }
+}
+
+
+ .banner-terms_conditions .scroll_down{
+    position: absolute;
+    transform:  translateY(20%);
+    opacity: 0;
+    will-change: transform, opacity;
+}
+
+
+@media only screen and (min-width: 768px) and (max-width:1024px) {
+     .banner-terms_conditions .scroll_down{
+        display: none;
+    }
+}
+
+@media only screen and (max-width: 767px) {
+     .banner-terms_conditions .scroll_down{
+        display: none;
+    }
+
+    .banner-terms_conditions .banner_header{
+        text-align: center;
+        font-size: 45px !important;
+        margin-inline: auto;
+     
+    }
+}
+
+@media only screen and (min-width: 2250px) {
+    .banner-terms_conditions .scroll-lotti .lotti_scroll_down{
+         width: 55px;
+        height: 55px;
+    }
+}
+
+@media only screen and (min-width:3150px) {
+    .banner-terms_conditions .scroll-lotti .lotti_scroll_down{
+        width: 85px;
+        height: 85px;
+    }
+}
+
+@media only screen and (max-width:380px) {
+    .banner-terms_conditions .banner_card text .white .xs .medium {
+        font-size: 15px;
+    }
+
+}

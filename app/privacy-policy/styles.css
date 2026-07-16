@@ -1,0 +1,9 @@
+
+.privacy-policy .contact_banner{
+    background-image: url("/images/legal/contact_banner_privacy.webp");
+}
+@media only screen and (max-width: 767px) {
+    .privacy-policy .contact_banner{
+        background-image: url("/images/legal/contact_banner_privacy_mobile.webp");
+    }
+}

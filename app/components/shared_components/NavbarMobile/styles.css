@@ -1,0 +1,113 @@
+
+
+/* Barra superior fija */
+.navbar-mobile {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 94%;
+    height: 60px;
+    border-radius: 20px;
+    background-color: var(--black);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 15px;
+    z-index: 100;
+    will-change: transform; /* Optimización para la animación de GSAP */
+}
+
+/* Contenedor del menú lateral (sidebar) */
+.menu-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%; /* Ocupa el 85% del ancho de la pantalla */
+    height: 100%;
+    background-color: var(--black);
+    z-index: 101;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    transform: translateX(-100%); /* Inicialmente oculto a la izquierda */
+    will-change: transform; /* Optimización para la animación */
+}
+
+/* Cabecera dentro del menú lateral */
+.menu-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+/* Botones de abrir y cerrar */
+.menu-open-btn,
+.menu-close-btn {
+    background: transparent;
+    border: 1px solid #F8F7F361;
+    border-radius: 5px;
+    width: 41px;
+    height: 41px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    padding: 0;
+}
+
+.menu-close-btn {
+    border-color: transparent;
+}
+
+/* Listas del menú */
+.menu-list, .menu-list-extra {
+    list-style: none;
+    padding: 0;
+}
+
+.menu-list-extra {
+    margin-top: auto; /* Empuja esta lista al final */
+}
+
+.menu-item {
+    margin-bottom: 1em;
+}
+
+.menu-item a {
+    color: #FFFFFF5C;
+    text-decoration: none;
+    font-size: 40px;
+    font-weight: 500;
+    font-weight: 300;
+}
+
+@media (max-width: 380px) {
+  .menu-item a {
+ font-size: 36px;
+
+  }
+
+    .menu-item  {
+
+ margin-bottom: 0.7em;
+  }
+}
+
+.menu-item.active a, .menu-item a:hover {
+    color: #fff;
+}
+
+.menu-list-extra .menu-item a {
+    font-size: 25px;
+    color: #fff;
+    font-weight: 300;
+}
+
+/* Ocultar en desktop */
+@media (min-width: 768px) {
+    .navbar-mobile, .menu-container {
+        display: none;
+    }
+}
