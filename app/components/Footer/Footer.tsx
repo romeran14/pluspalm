@@ -41,11 +41,11 @@ const Footer = () => {
                     <address className="links_box">
                         <Link className={"menu-links active"} target='_blank' href="mailto:example@testplaceholder.com" rel="noopener noreferrer">example@testplaceholder.com</Link>
                         <Link className={"menu-links active"} href="tel:+0 000 000 0000" target="_blank" rel="noopener noreferrer">+0 000 000 0000</Link>
-                        <Link className={"menu-links active"} href="https://maps.app.goo.gl/BqY7E6e2LW1HMgfn6" target="_blank" rel="noopener noreferrer">560 NE 26th court,<br/> Pompano Beach FL 3364</Link>
+                        <Link className={"menu-links active"} href="https://maps.app.goo.gl/qFUt4zuj9v5HgEUPA" target="_blank" rel="noopener noreferrer">843 SE 25th court,<br/> Fake Beach FL 8541</Link>
                     </address>
                     <div className="links_box_2">
                         <Link className={"menu-links"} target="_blank"  href="https://www.instagram.com/" rel="noopener noreferrer">Instagram</Link>
-                        <Link className={"menu-links"} target="_blank" href="https://www.facebook.com/share/1Fp36SnbgJ/?mibextid=wwXIfr" rel="noopener noreferrer">Facebook</Link>
+                        <Link className={"menu-links"} target="_blank" href="https://www.facebook.com" rel="noopener noreferrer">Facebook</Link>
                     </div>    
                 </div>   
             </div>
